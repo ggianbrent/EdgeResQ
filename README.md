@@ -2,14 +2,25 @@
 
 **A Zero-Hardware, 4-Layer Agentic Disaster Triage Cockpit for Philippine LGUs.**
 
-EdgeResQ is a monorepo for a disaster response platform with two prototype surfaces:
+EdgeResQ is a monorepo for a disaster response platform designed to support **citizen intake**, **edge-assisted verification**, and **LGU triage operations**.
 
-- **Mobile client** for citizen intake, offline capture, and edge telemetry
-- **Web dashboard** for LGU triage, verification, and situational awareness
+It combines two prototype surfaces:
 
-This repository is organized to keep shared contracts, backend logic, and documentation in one place.
+- **Mobile client** for citizen reporting, offline capture, and sensor-assisted checks
+- **Web dashboard** for LGU triage, verification, mapping, and incident management
 
-## Repository layout
+The goal is to keep shared schemas, backend logic, and documentation in one place so both prototypes can evolve together.
+
+## Core concept
+
+EdgeResQ is organized around a software-first disaster response flow:
+
+1. **Citizen intake** via the mobile app
+2. **Validation and verification** through backend services
+3. **Incident triage** in the web dashboard
+4. **Documentation and coordination** across the full repository
+
+## Repository structure
 
 ```text
 EdgeResQ/
@@ -27,7 +38,7 @@ EdgeResQ/
 ## Planned modules
 
 ### `apps/mobile/`
-Android client for the citizen intake flow, sensor-based checks, offline queueing, and fallback messaging.
+Android client for the citizen intake flow, offline queueing, and fallback messaging.
 
 ### `apps/web/`
 LGU dashboard for incident mapping, verification, triage, and operational review.
@@ -44,7 +55,7 @@ Architecture notes, demo flow, and project documentation.
 ### `infra/`
 Deployment helpers, Firebase setup, and environment configuration.
 
-## Next steps
+## Suggested next steps
 
 1. Scaffold the app folders
 2. Define shared incident schemas
