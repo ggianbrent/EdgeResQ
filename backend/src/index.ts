@@ -1,17 +1,15 @@
 import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { incidentRouter } from './routes/incidents.ts';
+import smsRouter from './routes/sms.ts';
 
 const app = new Hono();
 
-app.use('*', cors({
-  origin: '*',
-  allowMethods: ['GET', 'POST', 'OPTIONS'],
-}));
+app.use('/*', cors());
 
-app.route('/api/incidents', incidentRouter);
-
-app.get('/', (c) => c.text('EdgeResQ Edge Ingestion Engine Core Active.'));
+// Mounts the distinct JSON and SMS ingestion pipelines to separate URL endpoints.
+app.route('/routes/incidents', incidentRouter);
+app.route('/api/sms', smsRouter);
 
 export default {
   port: 3000,
