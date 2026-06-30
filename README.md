@@ -59,3 +59,11 @@ Deployment helpers, Firebase setup, and environment configuration.
 ## Contributing
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening pull requests or making changes.
+
+## Development setup
+
+For local development instructions, required software, environment variables, and backend startup notes, see [docs/dev-setup.md](docs/dev-setup.md).
+
+## Pull request template
+
+Contributors should use [`.github/pull_request_template.md`](.github/pull_request_template.md) when opening pull requests so each PR includes a summary, checklist, and notes.
