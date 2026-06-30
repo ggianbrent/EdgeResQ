@@ -7,7 +7,12 @@
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
-    "firebase-admin": "^12.0.0",
+    "firebase-admin": "^14.1.0",
     "hono": "^4.0.0"
-  }
+  },
+  "trustedDependencies": [
+    "@firebase/util",
+    "@google/genai",
+    "protobufjs"
+  ]
 }
