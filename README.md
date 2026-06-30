@@ -54,3 +54,8 @@ Architecture notes, demo flow, and project documentation.
 
 ### `infra/`
 Deployment helpers, Firebase setup, and environment configuration.
+
+
+## Contributing
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening pull requests or making changes.
