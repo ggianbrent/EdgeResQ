@@ -54,11 +54,3 @@ Architecture notes, demo flow, and project documentation.
 
 ### `infra/`
 Deployment helpers, Firebase setup, and environment configuration.
-
-## Suggested next steps
-
-1. Scaffold the app folders
-2. Define shared incident schemas
-3. Add backend ingestion endpoints
-4. Build the mobile prototype UI
-5. Build the LGU dashboard prototype
