@@ -11,10 +11,8 @@ incidentRouter.post('/ingest', async (c) => {
     const body = await c.req.json();
     const { category, latitude, longitude, severity, resourcesNeeded } = body;
 
-    // 1. Evaluate the Algorithmic Trust Score fluidly on ingestion
     const trustResult = await calculateTrustScore(category, latitude, longitude);
 
-    // 2. Feed structured parameters into Gemini for decision mapping context
     const geminiResponse = await ai.models.generateContent({
       model: 'gemini-2.5-flash',
       contents: `Analyze this emergency data for our triage lifecycle. 
@@ -22,7 +20,6 @@ incidentRouter.post('/ingest', async (c) => {
       Provide a brief 2-sentence structural hazard coordination assessment.`,
     });
 
-    // 3. Construct our standard contract incident object payload
     const newIncident = {
       category,
       latitude,
@@ -35,7 +32,7 @@ incidentRouter.post('/ingest', async (c) => {
       createdAt: new Date().toISOString()
     };
 
-    // 4. Temporarily mock the Firestore commit to bypass credential errors
+    // Temporarily mock the Firestore commit to bypass credential errors
     // const documentReference = await db.collection('incidents').add(newIncident);
     const mockDocumentId = `mock-id-${Date.now()}`;
     
