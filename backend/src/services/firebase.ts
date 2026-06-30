@@ -1,15 +1,22 @@
-/**
- * src/services/firebase.ts
- * Manages server-side Firestore cloud infrastructure links for EdgeResQ
- */
-import { initializeApp, getApps } from 'firebase-admin/app';
+import { initializeApp, cert, getApps } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
+import { readFileSync } from 'fs';
+import { join } from 'path';
+
 
 if (!getApps().length) {
-  // Hardcode a mock projectId value directly into the initialization layer for testing
-  initializeApp({ 
-    projectId: 'edgeresq-prototype' 
-  });
+  try {
+    const serviceAccountPath = join(process.cwd(), 'firebase-adminsdk.json');
+    const serviceAccount = JSON.parse(readFileSync(serviceAccountPath, 'utf8'));
+
+    initializeApp({
+      credential: cert(serviceAccount)
+    });
+    
+    console.log('[Firestore Database]: Production connection established successfully.');
+  } catch (error) {
+    console.error('[Firestore Database]: Connection failed. Verify firebase-adminsdk.json exists.', error);
+  }
 }
 
 export const db = getFirestore();

@@ -1,6 +1,7 @@
 import { Hono } from 'hono';
 import { decodeHexPayload } from '../utils/tokenizer.ts';
 import { calculateTrustScore } from '../services/trust.ts';
+import { db } from '../services/firebase.ts';
 
 const smsRouter = new Hono();
 
@@ -56,13 +57,22 @@ smsRouter.post('/ingest', async (c) => {
       createdAt: new Date().toISOString()
     };
 
-    // Mocks the database write temporarily for local testing verification.
-    console.log("\n[SMS INGESTION SUCCESS] Payload expanded and normalized:");
-    console.log(JSON.stringify(normalizedIncident, null, 2));
+    // Create the database write task
+    const writePromise = db.collection('incidents').add(normalizedIncident) as any; // Type assertion to any to bypass strict type checks for Firestore document reference
+    
+    // 15s timeout to prevent indefinite hanging if Firestore is unreachable
+    const timeoutPromise = new Promise((_, reject) => 
+      setTimeout(() => reject(new Error("Cloud database connection timed out. Check server internet connection.")), 15000)
+    );
+
+    const docRef = await Promise.race([writePromise, timeoutPromise]);
+
+    console.log(`\n[FIRESTORE WRITE SUCCESS] Incident saved with Cloud ID: ${docRef.id}`);
 
     return c.json({
       success: true,
-      message: "SMS payload decoded and processed securely.",
+      message: "Payload decoded and saved to cloud database securely.",
+      incidentId: docRef.id,
       data: normalizedIncident
     }, 201);
 
