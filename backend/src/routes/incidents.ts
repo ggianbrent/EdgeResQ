@@ -4,7 +4,7 @@ import { calculateTrustScore } from '../services/trust.ts';
 import { db } from '../services/firebase.ts';
 
 export const incidentRouter = new Hono();
-const ai = new GoogleGenAI({});
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 incidentRouter.post('/ingest', async (c) => {
   try {
@@ -35,13 +35,17 @@ incidentRouter.post('/ingest', async (c) => {
       createdAt: new Date().toISOString()
     };
 
-    // 4. Commit the record to our live 'incidents' cloud firestore collection
-    const documentReference = await db.collection('incidents').add(newIncident);
+    // 4. Temporarily mock the Firestore commit to bypass credential errors
+    // const documentReference = await db.collection('incidents').add(newIncident);
+    const mockDocumentId = `mock-id-${Date.now()}`;
+    
+    console.log("\n[MOCK DB WRITE] Incident payload ready for Firestore:");
+    console.log(JSON.stringify(newIncident, null, 2));
 
     return c.json({
       success: true,
-      message: 'Incident ingested and committed cleanly to Firestore',
-      incidentId: documentReference.id,
+      message: 'Incident ingested successfully (DB write mocked)',
+      incidentId: mockDocumentId,
       incidentState: trustResult.status,
       trustScore: trustResult.score,
       assessment: geminiResponse.text
