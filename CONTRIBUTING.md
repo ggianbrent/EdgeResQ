@@ -55,3 +55,16 @@ Use this format for all commits:
 - `packages/` for shared schemas and utilities
 - `docs/` for project documentation
 - `infra/` for deployment and environment assets
+
+## Pull requests
+
+When opening a pull request, please use the repository PR template located at:
+
+- [`.github/pull_request_template.md`](.github/pull_request_template.md)
+
+Please include:
+
+- a clear summary of the changes
+- any important notes or follow-up work
+- completed checklist items
+- testing details when applicable
