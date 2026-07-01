@@ -5,8 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  { label: "Flow", href: "#phone-console" },
   { label: "Problem", href: "#problem" },
-  { label: "How", href: "#how" },
   { label: "Simulator", href: "#sandbox" },
   { label: "Metrics", href: "#metrics" },
 ];
@@ -61,10 +61,10 @@ export default function Navbar() {
         {/* CTA */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="#sandbox"
+            href="#phone-console"
             className="text-sm px-4 py-2 rounded-lg bg-gradient-to-r from-resibo-emerald/10 to-resibo-blue/10 border border-resibo-emerald/20 text-resibo-emerald hover:border-resibo-emerald/40 transition-all duration-200"
           >
-            Try Simulator
+            Start Report
           </a>
         </div>
 
@@ -100,11 +100,11 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="#sandbox"
+                href="#phone-console"
                 onClick={() => setMobileOpen(false)}
                 className="text-sm px-4 py-2 rounded-lg bg-gradient-to-r from-resibo-emerald/10 to-resibo-blue/10 border border-resibo-emerald/20 text-resibo-emerald text-center mt-2"
               >
-                Try Simulator
+                Start Report
               </a>
             </div>
           </motion.div>

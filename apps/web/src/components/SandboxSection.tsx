@@ -457,9 +457,9 @@ export default function SandboxSection() {
             <div className="max-w-3xl mx-auto px-4 mb-4">
               <div className="flex items-center gap-2 w-full">
                 {[
-                  { id: 1, label: "01 Intake Intake" },
-                  { id: 2, label: "02 AI Fusion Fusion" },
-                  { id: 3, label: "03 Dispatch Verified Dispatch" },
+                  { id: 1, label: "01 Intake" },
+                  { id: 2, label: "02 AI Fusion" },
+                  { id: 3, label: "03 Dispatch" },
                 ].map((s) => {
                   const isActive = currentStep >= s.id;
                   const isCurrent = currentStep === s.id;
