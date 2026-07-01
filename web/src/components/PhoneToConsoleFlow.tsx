@@ -1,38 +1,17 @@
 "use client";
 
-import { useMemo, useState, type ComponentType } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useMemo, useState, useEffect, type ComponentType } from "react";
+import { motion, AnimatePresence, Variants } from "framer-motion";
 import {
-  Activity,
-  AlertTriangle,
-  Battery,
-  Camera,
-  CheckCircle2,
-  ChevronDown,
-  Clock,
-  Cpu,
-  Database,
-  Eye,
-  FileCheck2,
-  LayoutDashboard,
-  MapPin,
-  Moon,
-  Mountain,
-  Radio,
-  RotateCcw,
-  Satellite,
-  Send,
-  Shield,
-  Smartphone,
-  Sun,
-  Truck,
-  Wifi,
-  WifiOff,
-  Wind,
+  Activity, AlertTriangle, Battery, Camera, CheckCircle2, ChevronDown, Clock, Cpu,
+  Database, Eye, FileCheck2, LayoutDashboard, MapPin, Moon, Mountain, Radio, RotateCcw,
+  Satellite, Send, Shield, Smartphone, Sun, Truck, Wifi, WifiOff, Wind,
 } from "lucide-react";
 
-type Calamity = "Landslide" | "Typhoon" | "Earthquake";
-type Severity = "Moderate" | "High" | "Critical";
+const BACKEND_URL = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:8080";
+
+type Calamity = "Landslide" | "Typhoon" | "Earthquake" | string;
+type Severity = "Moderate" | "High" | "Critical" | string;
 type Connectivity = "Online" | "Mesh fallback" | "Offline queue";
 type GpsQuality = "Precise" | "Approximate" | "Weak";
 type BatteryLevel = "High" | "Medium" | "Low";
@@ -40,7 +19,7 @@ type SensorData = "Complete" | "Partial" | "Unavailable";
 type PhotoMetadata = "Available" | "Missing";
 type TimeOfDay = "Day" | "Night";
 type FlowPhase = "intake" | "processing" | "console" | "audit";
-type OperatorStatus = "Needs Review" | "Verified" | "Rejected" | "Dispatched";
+type OperatorStatus = "Needs Review" | "Verified" | "Rejected" | "Dispatched" | string;
 type IconComponent = ComponentType<{ className?: string }>;
 
 type JudgeControls = {
@@ -59,51 +38,28 @@ type CitizenReport = {
   resources: string[];
 };
 
-type FullReport = CitizenReport & JudgeControls & {
-  severity: Severity;
+type FullReport = {
   id: string;
+  calamity: Calamity;
+  location: string;
+  resources: string[];
+  severity: Severity;
   trustScore: number;
   status: OperatorStatus;
   coordinates: string;
   reporter: string;
   submittedAgo: string;
-  verificationEvidence: string[];
-  cautionEvidence: string[];
   aiAssessment?: string;
+  connectivity?: string;
+  verificationEvidence?: string[];
+  cautionEvidence?: string[];
+  timeOfDay?: string;
 };
 
-const calamities: Array<{
-  type: Calamity;
-  iconName: "Mountain" | "Wind" | "Activity";
-  defaultSeverity: Severity;
-  defaultLocation: string;
-  allResources: string[];
-  defaultResources: string[];
-}> = [
-  {
-    type: "Landslide",
-    iconName: "Mountain",
-    defaultSeverity: "Critical",
-    defaultLocation: "Brgy. San Isidro",
-    allResources: ["Heavy equipment", "Medic team", "Search and rescue", "Structural engineer", "Food packs"],
-    defaultResources: ["Heavy equipment", "Medic team"],
-  },
-  {
-    type: "Typhoon",
-    iconName: "Wind",
-    defaultSeverity: "High",
-    defaultLocation: "Brgy. Malanday",
-    allResources: ["Road clearing", "Generator", "Medic team", "Chainsaws", "Evacuation bus", "Food packs"],
-    defaultResources: ["Road clearing", "Generator", "Medic team"],
-  },
-  {
-    type: "Earthquake",
-    iconName: "Activity",
-    defaultSeverity: "Critical",
-    defaultLocation: "Brgy. Concepcion",
-    allResources: ["Search and rescue", "Medic team", "Structural engineer", "Heavy equipment", "Blood supply", "Food packs"],
-    defaultResources: ["Search and rescue", "Medic team"],
-  },
+const calamities = [
+  { type: "Landslide", iconName: "Mountain", defaultSeverity: "Critical", defaultLocation: "Brgy. San Isidro", allResources: ["Heavy equipment", "Medic team", "Search and rescue", "Structural engineer", "Food packs"], defaultResources: ["Heavy equipment", "Medic team"] },
+  { type: "Typhoon", iconName: "Wind", defaultSeverity: "High", defaultLocation: "Brgy. Malanday", allResources: ["Road clearing", "Generator", "Medic team", "Chainsaws", "Evacuation bus", "Food packs"], defaultResources: ["Road clearing", "Generator", "Medic team"] },
+  { type: "Earthquake", iconName: "Activity", defaultSeverity: "Critical", defaultLocation: "Brgy. Concepcion", allResources: ["Search and rescue", "Medic team", "Structural engineer", "Heavy equipment", "Blood supply", "Food packs"], defaultResources: ["Search and rescue", "Medic team"] },
 ];
 
 const datasetOptions = ["Yolanda (TY2013)", "Landslide Simulation", "EQ Simulation", "Custom Sim"];
@@ -116,26 +72,26 @@ const locationCoordinates: Record<string, string> = {
   "Brgy. Payatas": "14.7145 N, 121.1042 E",
 };
 
-const severityStylesDark: Record<Severity, string> = {
+const severityStylesDark: Record<string, string> = {
   Moderate: "border-resibo-emerald/25 bg-resibo-emerald/10 text-resibo-emerald",
   High: "border-amber-400/25 bg-amber-400/10 text-amber-300",
   Critical: "border-red-400/25 bg-red-500/10 text-red-300",
 };
 
-const statusStyles: Record<OperatorStatus, string> = {
+const statusStyles: Record<string, string> = {
   "Needs Review": "border-amber-400/25 bg-amber-400/10 text-amber-300",
   Verified: "border-resibo-emerald/25 bg-resibo-emerald/10 text-resibo-emerald",
   Rejected: "border-red-400/25 bg-red-500/10 text-red-300",
   Dispatched: "border-resibo-emerald/25 bg-resibo-emerald/10 text-resibo-emerald",
 };
 
-const mapDotStyles: Record<Calamity, string> = {
+const mapDotStyles: Record<string, string> = {
   Landslide: "bg-red-500 shadow-red-500/40",
   Typhoon: "bg-resibo-emerald shadow-resibo-emerald/40",
   Earthquake: "bg-amber-400 shadow-amber-400/40",
 };
 
-function CalamityIcon({ name, className }: { name: "Mountain" | "Wind" | "Activity"; className?: string }) {
+function CalamityIcon({ name, className }: { name: string; className?: string }) {
   if (name === "Mountain") return <Mountain className={className} />;
   if (name === "Wind") return <Wind className={className} />;
   return <Activity className={className} />;
@@ -199,15 +155,15 @@ function buildFullReport(citizen: CitizenReport, judge: JudgeControls): FullRepo
   };
 }
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 16 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.38, ease: "easeOut" as const } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.38, ease: "easeOut" } },
   exit: { opacity: 0, y: -10, transition: { duration: 0.2 } },
 };
 
-const consoleIn = {
+const consoleIn: Variants = {
   hidden: { scale: 0.9, opacity: 0, y: 24 },
-  visible: { scale: 1, opacity: 1, y: 0, transition: { type: "spring" as const, stiffness: 160, damping: 22, delay: 0.1 } },
+  visible: { scale: 1, opacity: 1, y: 0, transition: { type: "spring", stiffness: 160, damping: 22, delay: 0.1 } },
   exit: { scale: 0.94, opacity: 0, y: 8, transition: { duration: 0.22 } },
 };
 
@@ -219,7 +175,7 @@ export default function PhoneToConsoleFlow() {
     sensorData: "Complete",
     photoMetadata: "Available",
     timeOfDay: "Day",
-    dataset: "Flood Simulation",
+    dataset: "Landslide Simulation",
   });
 
   const [calamityIdx, setCalamityIdx] = useState(0);
@@ -236,7 +192,6 @@ export default function PhoneToConsoleFlow() {
   const citizen: CitizenReport = { calamity: calamityConfig.type, location, resources };
   const previewReport = useMemo(
     () => buildFullReport(citizen, judge),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [calamityIdx, location, resources, judge]
   );
   const activeReport = useMemo(() => {
@@ -254,6 +209,41 @@ export default function PhoneToConsoleFlow() {
     }));
   }, [submittedReports]);
 
+  // LIVE DATABASE QUEUE FETCH
+  useEffect(() => {
+    if (phase === "console") {
+      fetch(`${BACKEND_URL}/api/incidents`)
+        .then((res) => res.json())
+        .then((result) => {
+          if (result.success && result.data) {
+            const mappedLiveQueue = result.data.map((doc: any) => ({
+              ...previewReport,
+              id: doc.id,
+              calamity: doc.category.charAt(0).toUpperCase() + doc.category.slice(1),
+              severity: doc.severity ? doc.severity.charAt(0).toUpperCase() + doc.severity.slice(1) : "High",
+              location: "Live Cloud Location",
+              resources: doc.resourcesNeeded || [],
+              status: doc.status === "pending" ? "Needs Review" : doc.status.charAt(0).toUpperCase() + doc.status.slice(1),
+              trustScore: doc.trustScore ? Math.floor(doc.trustScore * 100) : 40,
+              coordinates: `${doc.latitude} N, ${doc.longitude} E`,
+              reporter: "Live Citizen ID",
+              submittedAgo: "live sync",
+              aiAssessment: doc.assessment,
+              verificationEvidence: ["Pulled dynamically from Google Cloud Firestore."],
+              cautionEvidence: []
+            }));
+            
+            setSubmittedReports((prev) => {
+              const localIds = new Set(prev.map(p => p.id));
+              const newLive = mappedLiveQueue.filter((l: any) => !localIds.has(l.id));
+              return [...prev, ...newLive];
+            });
+          }
+        })
+        .catch(console.error);
+    }
+  }, [phase, previewReport]);
+
   function pickCalamity(idx: number) {
     setCalamityIdx(idx);
     setLocation(calamities[idx].defaultLocation);
@@ -265,8 +255,14 @@ export default function PhoneToConsoleFlow() {
   }
 
   function updateJudge<K extends keyof JudgeControls>(key: K, val: JudgeControls[K]) {
-    setJudge((prev) => ({ ...prev, [key]: val }));
-  }
+  setJudge((prev) => ({ ...prev, [key]: val }));
+
+  fetch(`${BACKEND_URL}/api/simulation/update`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ [key]: val }) 
+  }).catch(console.error);
+}
 
   async function sendReport() {
     setPhase("processing");
@@ -276,22 +272,22 @@ export default function PhoneToConsoleFlow() {
     const lon = parseFloat(rawCoords.split(", ")[1].split(" ")[0]);
 
     try {
-      console.log("Transmission initialized. Hitting backend engine...");
-      
-      const response = await fetch("http://localhost:3000/api/incidents/ingest", {
+      const response = await fetch(`${BACKEND_URL}/api/incidents/ingest`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          category: citizen.calamity.toLowerCase(), // e.g. "typhoon"
+          category: citizen.calamity.toLowerCase(),
           latitude: lat,
           longitude: lon,
           severity: calcSeverity(citizen.calamity).toLowerCase(),
-          resourcesNeeded: citizen.resources
+          resourcesNeeded: citizen.resources,
+          dataset: judge.dataset
         })
       });
 
+      if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
       const result = await response.json();
-      console.log("LGU Backend Response:", result);
 
       if (result.success) {
         const realTrustScore = result.trustScore !== undefined 
@@ -308,26 +304,22 @@ export default function PhoneToConsoleFlow() {
           ...citizen,
           ...judge,
           severity: calcSeverity(citizen.calamity),
-          id: result.incidentId || `INC-26-${String(730 + submittedReports.length).padStart(4, "0")}`,
+          id: result.incidentId,
           trustScore: realTrustScore,
           status: realStatus,
           coordinates: rawCoords,
           reporter: "Citizen Phone",
           submittedAgo: "just now",
-          verificationEvidence,
-          cautionEvidence,
-          aiAssessment: result.assessment || result.data?.assessment // Catch Gemini's output!
+          aiAssessment: result.assessment || result.data?.assessment
         };
 
-        setSubmittedReports((prev) => [...prev, liveReport]);
+        setSubmittedReports((prev) => [liveReport, ...prev]);
         setSelectedReportId(liveReport.id);
-      } else {
-        console.error("Backend rejected the payload.");
       }
     } catch (error) {
       console.error("Network failed. Is the backend running?", error);
       const fallback = buildFullReport(citizen, judge);
-      setSubmittedReports((prev) => [...prev, { ...fallback, id: `INC-26-FALLBACK` }]);
+      setSubmittedReports((prev) => [{ ...fallback, id: `INC-26-FALLBACK` }, ...prev]);
       setSelectedReportId(`INC-26-FALLBACK`);
     }
   }
@@ -349,18 +341,28 @@ export default function PhoneToConsoleFlow() {
         setAuditStep(currentStep);
       } else {
         clearInterval(interval);
-        setSubmittedReports((prev) =>
-          prev.map((r) => (r.id === reportId ? { ...r, status: "Verified" } : r))
-        );
+        updateReportStatus(reportId, "Verified");
         setIsVerifying(false);
       }
     }, 600);
   }
 
-  function updateReportStatus(reportId: string, status: OperatorStatus) {
+  async function updateReportStatus(reportId: string, status: OperatorStatus) {
     setSubmittedReports((prev) =>
       prev.map((r) => (r.id === reportId ? { ...r, status } : r))
     );
+
+    if (reportId.includes("FALLBACK")) return;
+
+    try {
+      await fetch(`${BACKEND_URL}/api/incidents/${reportId}/status`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status: status.toLowerCase() })
+      });
+    } catch (error) {
+      console.error("Failed to patch status to backend.", error);
+    }
   }
 
   return (
@@ -372,10 +374,8 @@ export default function PhoneToConsoleFlow() {
       <div className="absolute inset-0 bg-grid-pattern opacity-[0.05]" />
       <div className="absolute left-1/2 top-0 h-[360px] w-[700px] -translate-x-1/2 rounded-full bg-gradient-radial from-resibo-emerald/6 via-transparent to-transparent blur-3xl pointer-events-none" />
 
-      {/* TOP BAR — JUDGE CONTROLS */}
       <TopBar judge={judge} onUpdate={updateJudge} phase={phase} trustScore={activeReport.trustScore} activeStatus={activeReport.status} />
 
-      {/* Starting point fullscreen experience recommendation note */}
       {phase === "intake" && (
         <div className="w-full bg-amber-400/10 border-b border-amber-400/20 px-4 py-2 flex items-center justify-between text-xs text-amber-300 font-mono shrink-0">
           <div className="flex items-center gap-2">
@@ -385,7 +385,6 @@ export default function PhoneToConsoleFlow() {
         </div>
       )}
 
-      {/* MAIN CONTENT */}
       <div className="relative z-10 flex flex-1 items-center justify-center overflow-hidden px-4 py-3 sm:px-6">
         <AnimatePresence mode="wait">
           {phase === "intake" && (
@@ -424,7 +423,7 @@ export default function PhoneToConsoleFlow() {
                 report={activeReport}
                 queueItems={queueItems}
                 operatorStatus={activeReport.status}
-                mapDotClass={mapDotStyles[activeReport.calamity]}
+                mapDotClass={mapDotStyles[activeReport.calamity] || mapDotStyles["Typhoon"]}
                 onAction={(status) => {
                   if (status === "Verified") {
                     triggerVerify(activeReport.id);
@@ -469,7 +468,6 @@ export default function PhoneToConsoleFlow() {
         </AnimatePresence>
       </div>
 
-      {/* BOTTOM STATUS BAR */}
       <div className="relative z-20 shrink-0 border-t border-white/[0.04] bg-black/50 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
           <div className="flex items-center gap-2 text-[10px] font-mono text-text-muted">
@@ -506,11 +504,7 @@ function TopBar({ judge, onUpdate, phase, trustScore, activeStatus }: {
           </div>
           <div className="hidden h-4 w-px bg-white/10 sm:block" />
           <div className="flex flex-wrap items-center gap-2">
-            <JudgeSelect icon={Satellite} label="GPS" value={judge.gpsQuality} options={["Precise", "Approximate", "Weak"]} onChange={(v) => onUpdate("gpsQuality", v as GpsQuality)} />
             <JudgeSelect icon={judge.connectivity === "Online" ? Wifi : judge.connectivity === "Mesh fallback" ? Radio : WifiOff} label="Net" value={judge.connectivity} options={["Online", "Mesh fallback", "Offline queue"]} onChange={(v) => onUpdate("connectivity", v as Connectivity)} />
-            <JudgeSelect icon={Battery} label="Bat" value={judge.batteryLevel} options={["High", "Medium", "Low"]} onChange={(v) => onUpdate("batteryLevel", v as BatteryLevel)} />
-            <JudgeSelect icon={Cpu} label="Sensors" value={judge.sensorData} options={["Complete", "Partial", "Unavailable"]} onChange={(v) => onUpdate("sensorData", v as SensorData)} />
-            <JudgeSelect icon={Camera} label="Photo" value={judge.photoMetadata} options={["Available", "Missing"]} onChange={(v) => onUpdate("photoMetadata", v as PhotoMetadata)} />
             <JudgeSelect icon={judge.timeOfDay === "Day" ? Sun : Moon} label="Time" value={judge.timeOfDay} options={["Day", "Night"]} onChange={(v) => onUpdate("timeOfDay", v as TimeOfDay)} />
             <div className="hidden h-4 w-px bg-white/10 sm:block" />
             <JudgeSelect icon={Database} label="Dataset" value={judge.dataset} options={datasetOptions} onChange={(v) => onUpdate("dataset", v)} highlight={judge.dataset === "Yolanda (TY2013)"} />
@@ -612,7 +606,6 @@ function PhoneView({ calamityIdx, location, resources, trustScore, onPickCalamit
       </div>
 
       <div className="flex flex-1 flex-col overflow-y-auto bg-gray-50 p-3 gap-3">
-        {/* Calamity */}
         <div>
           <label className="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-gray-500">
             What happened? <span className="text-red-400">*</span>
@@ -636,7 +629,6 @@ function PhoneView({ calamityIdx, location, resources, trustScore, onPickCalamit
           </div>
         </div>
 
-        {/* Location — GPS auto-fill, manually editable */}
         <div>
           <label className="mb-2 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-gray-500">
             <MapPin className="h-3 w-3 text-emerald-500" />
@@ -657,7 +649,6 @@ function PhoneView({ calamityIdx, location, resources, trustScore, onPickCalamit
           </div>
         </div>
 
-        {/* Resources checklist */}
         <div>
           <label className="mb-2 block text-[10px] font-bold uppercase tracking-[0.12em] text-gray-500">
             What do you need? <span className="text-red-400">*</span>
@@ -686,7 +677,6 @@ function PhoneView({ calamityIdx, location, resources, trustScore, onPickCalamit
         </div>
       </div>
 
-      {/* ── Pinned bottom: Trust + Send (always visible) ── */}
       <div className="shrink-0 bg-gray-50 border-t border-gray-100 px-3 py-2.5 flex flex-col gap-2">
         <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 flex items-center justify-between">
           <div>
@@ -713,39 +703,33 @@ function PhoneView({ calamityIdx, location, resources, trustScore, onPickCalamit
 }
 
 function ProcessingView({ report, onOpenConsole }: { report: FullReport; onOpenConsole: () => void }) {
-  const syncText = report.connectivity === "Online" ? "Live network delivery confirmed" : report.connectivity === "Mesh fallback" ? "Mesh packet relayed to LGU console" : "Offline queue synced after reconnect";
-  const checks: Array<{ label: string; icon: IconComponent }> = [
+  const evidenceCount = report.verificationEvidence?.length ?? 0;
+  const connectivity = report.connectivity ?? "Online";
+
+  const syncText = connectivity === "Online" 
+    ? "Live network delivery confirmed" 
+    : "Packet relayed to LGU console";
+
+  const checks = [
     { label: "Report payload received", icon: Smartphone },
-    { label: syncText, icon: report.connectivity === "Online" ? Wifi : report.connectivity === "Mesh fallback" ? Radio : WifiOff },
-    { label: "Telemetry & conditions verified", icon: Cpu },
-    { label: `Trust score computed: ${report.trustScore}/100`, icon: Shield },
-    { label: `${report.verificationEvidence.length} verification signals found`, icon: CheckCircle2 },
+    { label: syncText, icon: Wifi },
+    { label: `Trust score: ${report.trustScore ?? 0}/100`, icon: Shield },
+    { label: `${evidenceCount} signals found`, icon: CheckCircle2 },
   ];
 
   return (
     <div className="flex flex-col items-center gap-6 text-center">
-      <div>
-        <span className="inline-flex items-center gap-2 rounded-full border border-resibo-emerald/15 bg-resibo-emerald/8 px-3 py-1 text-[10px] font-mono uppercase tracking-[0.18em] text-resibo-emerald">Processing</span>
-        <h2 className="mt-3 text-2xl font-bold text-text-primary sm:text-3xl">Report prepared for LGU triage.</h2>
-        <p className="mt-2 text-sm text-text-secondary">The phone handoff becomes one incident record in the console queue.</p>
+      <h2 className="text-2xl font-bold text-text-primary">Report prepared for LGU triage.</h2>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        {checks.map((c) => (
+          <div key={c.label} className="p-3 border border-white/6 bg-white/[0.03] rounded-xl text-[11px] text-text-secondary">
+            {c.label}
+          </div>
+        ))}
       </div>
-      <div className="grid w-full grid-cols-2 gap-2 sm:grid-cols-5">
-        {checks.map((check, i) => {
-          const Icon = check.icon;
-          return (
-            <motion.div key={check.label} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.1 }} className="rounded-xl border border-white/6 bg-white/[0.03] p-3">
-              <div className="mb-2 flex items-center justify-between">
-                <Icon className="h-4 w-4 text-resibo-emerald" />
-                <span className="font-mono text-[10px] text-text-muted">0{i + 1}</span>
-              </div>
-              <p className="text-[11px] leading-snug text-text-secondary">{check.label}</p>
-            </motion.div>
-          );
-        })}
-      </div>
-      <motion.button initial={{ opacity: 0, scale: 0.92 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.65 }} onClick={onOpenConsole} className="inline-flex items-center gap-2 rounded-xl bg-resibo-emerald text-black px-6 py-3 text-sm font-bold shadow-lg shadow-resibo-emerald/15 transition hover:scale-[1.02] active:scale-[0.98]">
-        <LayoutDashboard className="h-4 w-4 text-black" />Open LGU Console
-      </motion.button>
+      <button onClick={onOpenConsole} className="bg-resibo-emerald text-black px-6 py-3 font-bold rounded-xl">
+        Open LGU Console
+      </button>
     </div>
   );
 }
@@ -799,7 +783,7 @@ function ConsoleView({
                       <div className="font-mono text-[10px] text-text-primary">{item.id}</div>
                       <div className="text-xs font-medium text-text-primary">{item.calamity}</div>
                     </div>
-                    <span className={`rounded-full border px-1.5 py-0.5 text-[8px] font-mono ${severityStylesDark[item.severity as Severity] ?? severityStylesDark.Moderate}`}>{item.severity}</span>
+                    <span className={`rounded-full border px-1.5 py-0.5 text-[8px] font-mono ${severityStylesDark[item.severity] ?? severityStylesDark.Moderate}`}>{item.severity}</span>
                   </div>
                   <div className="flex items-center gap-1 text-[10px] text-text-secondary">
                     <MapPin className="h-3 w-3 text-text-muted shrink-0" />
@@ -807,7 +791,7 @@ function ConsoleView({
                   </div>
                   <div className="mt-1.5 flex items-center justify-between">
                     <span className="text-[9px] text-text-muted">{item.age}</span>
-                    <span className={`rounded-full border px-1.5 py-0.5 text-[8px] font-mono ${statusStyles[item.status as OperatorStatus] ?? statusStyles["Needs Review"]}`}>{item.status}</span>
+                    <span className={`rounded-full border px-1.5 py-0.5 text-[8px] font-mono ${statusStyles[item.status] ?? statusStyles["Needs Review"]}`}>{item.status}</span>
                   </div>
                 </button>
               );
@@ -875,7 +859,6 @@ function ConsoleView({
             </div>
           </div>
 
-          {/* AI Rescue Audit Panel (What they have & What to send) */}
           {(operatorStatus === "Verified" || operatorStatus === "Dispatched") && (
             <div className="rounded-xl border border-amber-400/20 bg-amber-400/5 p-2.5 space-y-2">
               <div className="flex items-center justify-between border-b border-white/5 pb-1">
@@ -893,19 +876,7 @@ function ConsoleView({
                   </span>
                   <div className="grid grid-cols-2 gap-x-2 gap-y-0.5 rounded bg-black/30 p-1.5 text-[8px] font-mono text-text-secondary">
                     <div>
-                      <span className="text-text-muted">GPS:</span> <span className="text-text-primary font-bold">{report.gpsQuality}</span>
-                    </div>
-                    <div>
                       <span className="text-text-muted">Net:</span> <span className="text-text-primary font-bold">{report.connectivity}</span>
-                    </div>
-                    <div>
-                      <span className="text-text-muted">Bat:</span> <span className="text-text-primary font-bold">{report.batteryLevel}</span>
-                    </div>
-                    <div>
-                      <span className="text-text-muted">Sensors:</span> <span className="text-text-primary font-bold">{report.sensorData}</span>
-                    </div>
-                    <div>
-                      <span className="text-text-muted">EXIF:</span> <span className="text-text-primary font-bold">{report.photoMetadata}</span>
                     </div>
                     <div>
                       <span className="text-text-muted">Score:</span> <span className="text-amber-400 font-bold">{report.trustScore}%</span>
@@ -943,7 +914,7 @@ function ConsoleView({
           <div>
             <span className="mb-1.5 block text-[9px] font-mono uppercase tracking-wider text-text-muted">Evidence (Click to audit)</span>
             <div className="space-y-1">
-              {report.verificationEvidence.map((s) => (
+              {report.verificationEvidence?.map((s) => (
                 <SignalRow
                   key={s}
                   label={s}
@@ -952,7 +923,7 @@ function ConsoleView({
                   onClick={() => setActiveSignal(activeSignal === s ? null : s)}
                 />
               ))}
-              {report.cautionEvidence.map((s) => (
+              {report.cautionEvidence?.map((s) => (
                 <SignalRow
                   key={s}
                   label={s}
@@ -1006,6 +977,7 @@ function SignalRow({
     "GPS Altitude Check": "Altitude: 124m | HDOP: 1.1 (Precise)",
     "Meta Population Layer": "Density index: 1,240/km² (High risk)",
     "Report Clustering": "Cluster match: 3 reports in 500m radius",
+    "Pulled dynamically from Google Cloud Firestore.": "Database synced via real-time integration."
   };
 
   const detailText = signalDetails[label] ?? "Verified payload telemetry.";
@@ -1147,7 +1119,6 @@ function AuditView({
       </div>
 
       <div className="space-y-4">
-        {/* What They Have At The Moment */}
         <div className="space-y-1.5">
           <span className="text-[10px] font-mono text-text-muted uppercase tracking-wider block">
             What they have at the moment
@@ -1157,22 +1128,10 @@ function AuditView({
               <span className="text-text-muted">Calamity:</span> <span className="text-text-primary font-bold">{report.calamity}</span>
             </div>
             <div>
-              <span className="text-text-muted">GPS Quality:</span> <span className="text-text-primary font-bold">{report.gpsQuality}</span>
-            </div>
-            <div>
               <span className="text-text-muted">Coordinates:</span> <span className="text-text-primary font-bold">{report.coordinates}</span>
             </div>
             <div>
               <span className="text-text-muted">Connectivity:</span> <span className="text-text-primary font-bold">{report.connectivity}</span>
-            </div>
-            <div>
-              <span className="text-text-muted">Sensor Data:</span> <span className="text-text-primary font-bold">{report.sensorData}</span>
-            </div>
-            <div>
-              <span className="text-text-muted">Photo EXIF:</span> <span className="text-text-primary font-bold">{report.photoMetadata}</span>
-            </div>
-            <div>
-              <span className="text-text-muted">Battery Level:</span> <span className="text-text-primary font-bold">{report.batteryLevel}</span>
             </div>
             <div>
               <span className="text-text-muted">Trust Index:</span> <span className="text-amber-400 font-bold">{report.trustScore}%</span>
@@ -1180,7 +1139,6 @@ function AuditView({
           </div>
         </div>
 
-        {/* What To Send */}
         <div className="space-y-1.5">
           <span className="text-[10px] font-mono text-text-muted uppercase tracking-wider block">
             What to send

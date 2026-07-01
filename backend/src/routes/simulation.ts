@@ -3,14 +3,24 @@ import { defaultPresets, SimulationPreset } from '../utils/disasterDataset.ts';
 
 const simulationRouter = new Hono();
 
-// We will let this start as null, and assign the first CSV preset dynamically on the first request
-export let activeSimulationState: SimulationPreset | null = null;
+export let activeSimulationState: SimulationPreset = {
+  id: "DEFAULT",
+  name: "Default Dataset Matrix",
+  description: "Initial system state",
+  historicalYear: 2022,
+  networkCondition: 'normal',
+  cellularDropRate: 0,
+  targetCoordinates: { latitude: 0, longitude: 0 }
+};
 
-simulationRouter.get('/state', (c) => {
-  if (!activeSimulationState && defaultPresets.length > 0) {
+const ensureState = () => {
+  if (activeSimulationState.id === "DEFAULT" && defaultPresets.length > 0) {
     activeSimulationState = { ...defaultPresets[0] };
   }
+};
 
+simulationRouter.get('/state', (c) => {
+  ensureState();
   return c.json({
     activePreset: activeSimulationState,
     availablePresets: defaultPresets
@@ -20,17 +30,14 @@ simulationRouter.get('/state', (c) => {
 simulationRouter.post('/update', async (c) => {
   try {
     const body = await c.req.json();
-    
-    if (!activeSimulationState) {
-       activeSimulationState = { ...defaultPresets[0] };
-    }
+    ensureState();
 
     activeSimulationState = {
       ...activeSimulationState,
       ...body
     };
 
-    console.log(`[Simulation State Updated]: Switched to config -> ${activeSimulationState!.name}`);
+    console.log(`[Simulation State Updated]: ${activeSimulationState.name} | Network: ${activeSimulationState.networkCondition}`);
     return c.json({ success: true, updatedState: activeSimulationState });
   } catch (error) {
     return c.text("Invalid configuration object payload.", 400);
