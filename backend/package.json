@@ -15,5 +15,10 @@
     "@firebase/util",
     "@google/genai",
     "protobufjs"
-  ]
+  ],
+  "allowScripts": {
+    "@firebase/util@1.15.1": true,
+    "@google/genai@1.52.0": true,
+    "protobufjs@7.6.4": true
+  }
 }
