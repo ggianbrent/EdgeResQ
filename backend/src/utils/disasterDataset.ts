@@ -61,7 +61,7 @@ export function loadCsvDatasets() {
     const typhoons = parseDisasterFile('typhoons.csv', 'typhoon');
     const landslides = parseDisasterFile('landslides.csv', 'landslide');
 
-    historicalSimulationPool = [...earthquakes, ...typhoons, ...landslides];
+    historicalSimulationPool = [...earthquakes, ...typhoons, ...landslides]; 
 
     console.log(`[Dataset Engine]: Successfully loaded ${historicalSimulationPool.length} total historical records into memory.`);
 
