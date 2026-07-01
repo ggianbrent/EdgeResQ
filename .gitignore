@@ -1,0 +1,12 @@
+**/node_modules/
+node_modules/
+
+**/text/
+**/.next/
+.next/
+
+**/.env
+.env
+
+*firebase-adminsdk*.json
+firebase-adminsdk.json

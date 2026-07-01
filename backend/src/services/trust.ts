@@ -7,14 +7,18 @@ export async function verifyIncidentTrust(
   longitude: number
 ): Promise<boolean> {
   try {
-    console.log(`[Scenario Verification Engine]: Evaluating report against running sandbox preset: ${activeSimulationState!.name}`);
+    const currentPresetName = activeSimulationState ? activeSimulationState.name : "Default Dataset Matrix";
+    console.log(`[Scenario Verification Engine]: Evaluating report against running sandbox preset: ${currentPresetName}`);  
 
-    if (activeSimulationState!.networkCondition === 'total_blackout') {
-      console.log(`[Simulation Flag]: Core network pathways offline. Routing via offline verification matrix thresholds.`);
+    const currentNetwork = activeSimulationState ? activeSimulationState.networkCondition : 'normal';
+
+    if (currentNetwork === 'total_blackout') {
+      console.log(`[Dataset Engine]: Network blackout simulated. Applying heavy coordinate decay...`);
     }
 
-    const targetedEvents = historicalSimulationPool.filter(event => 
-      event.category === category && event.year === activeSimulationState!.historicalYear
+    const runningYear = activeSimulationState ? activeSimulationState.historicalYear : 2022;
+      const targetedEvents = historicalSimulationPool.filter(event => 
+      event.category === category && event.year === runningYear
     );
 
     for (const event of targetedEvents) {

@@ -69,6 +69,7 @@ type FullReport = CitizenReport & JudgeControls & {
   submittedAgo: string;
   verificationEvidence: string[];
   cautionEvidence: string[];
+  aiAssessment?: string;
 };
 
 const calamities: Array<{
@@ -267,14 +268,68 @@ export default function PhoneToConsoleFlow() {
     setJudge((prev) => ({ ...prev, [key]: val }));
   }
 
-  function sendReport() {
-    const report = buildFullReport(citizen, judge);
-    const uniqueId = `INC-26-${String(730 + submittedReports.length).padStart(4, "0")}`;
-    const reportWithUniqueId = { ...report, id: uniqueId };
-    
-    setSubmittedReports((prev) => [...prev, reportWithUniqueId]);
-    setSelectedReportId(uniqueId);
+  async function sendReport() {
     setPhase("processing");
+
+    const rawCoords = locationCoordinates[location] ?? "14.6507 N, 121.1029 E";
+    const lat = parseFloat(rawCoords.split(" ")[0]);
+    const lon = parseFloat(rawCoords.split(", ")[1].split(" ")[0]);
+
+    try {
+      console.log("Transmission initialized. Hitting backend engine...");
+      
+      const response = await fetch("http://localhost:3000/api/incidents/ingest", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          category: citizen.calamity.toLowerCase(), // e.g. "typhoon"
+          latitude: lat,
+          longitude: lon,
+          severity: calcSeverity(citizen.calamity).toLowerCase(),
+          resourcesNeeded: citizen.resources
+        })
+      });
+
+      const result = await response.json();
+      console.log("LGU Backend Response:", result);
+
+      if (result.success) {
+        const realTrustScore = result.trustScore !== undefined 
+          ? result.trustScore * 100 
+          : (result.data?.trustScore * 100) || 40;
+          
+        const realStatus = (result.incidentState || result.data?.status) === "pending" 
+          ? "Needs Review" 
+          : "Verified";
+
+        const { verificationEvidence, cautionEvidence } = buildEvidence({...citizen, ...judge});
+        
+        const liveReport: FullReport = {
+          ...citizen,
+          ...judge,
+          severity: calcSeverity(citizen.calamity),
+          id: result.incidentId || `INC-26-${String(730 + submittedReports.length).padStart(4, "0")}`,
+          trustScore: realTrustScore,
+          status: realStatus,
+          coordinates: rawCoords,
+          reporter: "Citizen Phone",
+          submittedAgo: "just now",
+          verificationEvidence,
+          cautionEvidence,
+          aiAssessment: result.assessment || result.data?.assessment // Catch Gemini's output!
+        };
+
+        setSubmittedReports((prev) => [...prev, liveReport]);
+        setSelectedReportId(liveReport.id);
+      } else {
+        console.error("Backend rejected the payload.");
+      }
+    } catch (error) {
+      console.error("Network failed. Is the backend running?", error);
+      const fallback = buildFullReport(citizen, judge);
+      setSubmittedReports((prev) => [...prev, { ...fallback, id: `INC-26-FALLBACK` }]);
+      setSelectedReportId(`INC-26-FALLBACK`);
+    }
   }
 
   function resetFlow() {
@@ -1139,7 +1194,10 @@ function AuditView({
               ))}
             </div>
             <p className="text-xs text-text-secondary leading-relaxed font-mono">
-              <span className="text-amber-400 font-bold">LGU Triage Action:</span> Deploy verified assets to coordinates <span className="text-text-primary font-bold">{report.coordinates}</span>. Priority: <span className="text-red-400 font-bold">{report.severity}</span>.
+              <span className="text-amber-400 font-bold">LGU Triage Action:</span>{" "}
+              {report.aiAssessment 
+                ? report.aiAssessment 
+                : `Deploy verified assets to coordinates ${report.coordinates}. Priority: ${report.severity}.`}
             </p>
           </div>
         </div>

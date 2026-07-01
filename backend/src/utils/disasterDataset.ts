@@ -25,11 +25,9 @@ export interface SimulationPreset {
 export let historicalSimulationPool: HistoricalEvent[] = [];
 export let defaultPresets: SimulationPreset[] = [];
 
-// Helper function to read and parse a specific CSV file
 function parseDisasterFile(filename: string, category: 'earthquake' | 'typhoon' | 'landslide'): HistoricalEvent[] {
   const csvPath = join(process.cwd(), 'datasets', filename);
   
-  // Failsafe: If the file isn't uploaded yet, return an empty array instead of crashing the server
   if (!existsSync(csvPath)) {
     console.warn(`[Dataset Warning]: ${filename} not found. Skipping ${category} dataset.`);
     return [];
@@ -42,37 +40,51 @@ function parseDisasterFile(filename: string, category: 'earthquake' | 'typhoon' 
     trim: true
   });
 
-  return records.map((row: any, index: number) => ({
-    id: row.id || `${category.toUpperCase()}-CSV-${index}`,
-    category: category,
-    year: parseInt(row.year, 10),
-    latitude: parseFloat(row.latitude),
-    longitude: parseFloat(row.longitude),
-    intensity: row.intensity || row.magnitude || 'Unspecified',
-    location: row.location || 'Unknown Location'
-  }));
+  return records.map((row: any, index: number) => {
+    let parsedIntensity = 'Unspecified';
+    if (row.magnitude && row.magnitude.trim() !== '') {
+        parsedIntensity = category === 'earthquake' ? `Mag ${row.magnitude}` : row.magnitude;
+    } else if (category === 'landslide' && row.category && row.category.trim() !== '') {
+        parsedIntensity = row.category;
+    }
+
+    let parsedLocation = row.location && row.location.trim() !== '' ? row.location : 'Unknown Location';
+    if (category === 'typhoon' && parsedLocation.toLowerCase() === 'western north pacific') {
+        parsedLocation = 'Western North Pacific Basin';
+    }
+
+    return {
+      id: row.id || `${category.toUpperCase()}-CSV-${index}`,
+      category: category,
+      year: parseInt(row.year, 10),
+      latitude: parseFloat(row.latitude),
+      longitude: parseFloat(row.longitude),
+      intensity: parsedIntensity,
+      location: parsedLocation
+    };
+  });
 }
 
 export function loadCsvDatasets() {
   try {
-    console.log('[Dataset Engine]: Booting multi-category CSV parsing sequence...');
+    console.log('[Dataset Engine]: Booting multi-category CSV parsing sequence with strict headers...');
     
     const earthquakes = parseDisasterFile('earthquakes.csv', 'earthquake');
     const typhoons = parseDisasterFile('typhoons.csv', 'typhoon');
     const landslides = parseDisasterFile('landslides.csv', 'landslide');
 
-    historicalSimulationPool = [...earthquakes, ...typhoons, ...landslides]; 
+    historicalSimulationPool = [...earthquakes, ...typhoons, ...landslides];
 
     console.log(`[Dataset Engine]: Successfully loaded ${historicalSimulationPool.length} total historical records into memory.`);
 
     defaultPresets = [];
     
     if (earthquakes.length > 0) {
-      const eq = earthquakes[0];
+      const eq = earthquakes[0]; 
       defaultPresets.push({
         id: `PRESET_${eq.id}`,
         name: `${eq.year} ${eq.location} Seismic Event`,
-        description: `Simulates a major earthquake scenario causing severe infrastructure damage and cellular grid failure.`,
+        description: `Simulates a ${eq.intensity} earthquake scenario causing severe infrastructure damage.`,
         historicalYear: eq.year,
         networkCondition: 'total_blackout',
         cellularDropRate: 0.90,
@@ -81,11 +93,11 @@ export function loadCsvDatasets() {
     }
 
     if (typhoons.length > 0) {
-      const ty = typhoons[0];
+      const ty = typhoons[0]; 
       defaultPresets.push({
         id: `PRESET_${ty.id}`,
         name: `${ty.year} ${ty.location} Typhoon`,
-        description: `Simulates heavy flooding and high winds resulting in degraded signal propagation.`,
+        description: `Simulates a typhoon resulting in degraded signal propagation. Intensity: ${ty.intensity}.`,
         historicalYear: ty.year,
         networkCondition: 'low_signal',
         cellularDropRate: 0.60,
@@ -94,11 +106,11 @@ export function loadCsvDatasets() {
     }
 
     if (landslides.length > 0) {
-      const ls = landslides[0];
+      const ls = landslides[0]; 
       defaultPresets.push({
         id: `PRESET_${ls.id}`,
         name: `${ls.year} ${ls.location} Landslide`,
-        description: `Simulates localized terrain collapse severing local fiber optic lines.`,
+        description: `Simulates localized terrain collapse. Category: ${ls.intensity}.`,
         historicalYear: ls.year,
         networkCondition: 'low_signal',
         cellularDropRate: 0.40,
