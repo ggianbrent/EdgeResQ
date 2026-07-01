@@ -10,7 +10,7 @@ export function decodeHexPayload(hexString: string) {
   const resourcesHex = cleanHex.substring(4, 8);
 
   const categoryMap: Record<string, string> = {
-    '01': 'flood',
+    '01': 'typhoon',
     '02': 'fire',
     '03': 'landslide',
     '04': 'earthquake',

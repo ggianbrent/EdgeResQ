@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
 import { GoogleGenAI } from '@google/genai';
-import { calculateTrustScore } from '../services/trust.ts';
+import { verifyIncidentTrust } from '../services/trust.ts';
 import { db } from '../services/firebase.ts';
 
 export const incidentRouter = new Hono();
@@ -11,12 +11,18 @@ incidentRouter.post('/ingest', async (c) => {
     const body = await c.req.json();
     const { category, latitude, longitude, severity, resourcesNeeded } = body;
 
-    const trustResult = await calculateTrustScore(category, latitude, longitude);
+    const isVerified = await verifyIncidentTrust(
+      body.category, 
+      body.latitude, 
+      body.longitude
+    );
+
+    const finalTrustScore = isVerified ? 1.0 : 0.4;
 
     const geminiResponse = await ai.models.generateContent({
       model: 'gemini-2.5-flash',
       contents: `Analyze this emergency data for our triage lifecycle. 
-      Category: ${category}, Severity: ${severity}, Trust Matrix Status: ${trustResult.status}.
+      Category: ${category}, Severity: ${severity}, Trust Matrix Status: ${isVerified ? 'Verified' : 'Pending'}.
       Provide a brief 2-sentence structural hazard coordination assessment.`,
     });
 
@@ -26,14 +32,13 @@ incidentRouter.post('/ingest', async (c) => {
       longitude,
       severity,
       resourcesNeeded: resourcesNeeded || [],
-      status: trustResult.status, // Switches between pending or verified automatically
-      trustScore: trustResult.score,
+      status: isVerified ? 'verified' : 'pending',
+      trustScore: finalTrustScore,
       assessment: geminiResponse.text,
       createdAt: new Date().toISOString()
     };
 
-    // Temporarily mock the Firestore commit to bypass credential errors
-    // const documentReference = await db.collection('incidents').add(newIncident);
+    const documentReference = await db.collection('incidents').add(newIncident);
     const mockDocumentId = `mock-id-${Date.now()}`;
     
     console.log("\n[MOCK DB WRITE] Incident payload ready for Firestore:");
@@ -43,8 +48,8 @@ incidentRouter.post('/ingest', async (c) => {
       success: true,
       message: 'Incident ingested successfully (DB write mocked)',
       incidentId: mockDocumentId,
-      incidentState: trustResult.status,
-      trustScore: trustResult.score,
+      incidentState: newIncident.status,
+      trustScore: finalTrustScore,
       assessment: geminiResponse.text
     }, 201);
 
