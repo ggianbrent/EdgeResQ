@@ -7,14 +7,14 @@ export async function verifyIncidentTrust(
   longitude: number
 ): Promise<boolean> {
   try {
-    console.log(`[Scenario Verification Engine]: Evaluating report against running sandbox preset: ${activeSimulationState.name}`);
+    console.log(`[Scenario Verification Engine]: Evaluating report against running sandbox preset: ${activeSimulationState!.name}`);
 
-    if (activeSimulationState.networkCondition === 'total_blackout') {
+    if (activeSimulationState!.networkCondition === 'total_blackout') {
       console.log(`[Simulation Flag]: Core network pathways offline. Routing via offline verification matrix thresholds.`);
     }
 
     const targetedEvents = historicalSimulationPool.filter(event => 
-      event.category === category && event.year === activeSimulationState.historicalYear
+      event.category === category && event.year === activeSimulationState!.historicalYear
     );
 
     for (const event of targetedEvents) {

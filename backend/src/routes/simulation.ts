@@ -3,29 +3,34 @@ import { defaultPresets, SimulationPreset } from '../utils/disasterDataset.ts';
 
 const simulationRouter = new Hono();
 
-// Global memory state holding the active scenario configuration during the presentation
-export let activeSimulationState: SimulationPreset = { ...defaultPresets[0] };
+// We will let this start as null, and assign the first CSV preset dynamically on the first request
+export let activeSimulationState: SimulationPreset | null = null;
 
-// Endpoint to fetch the list of available presets and current runtime configuration
 simulationRouter.get('/state', (c) => {
+  if (!activeSimulationState && defaultPresets.length > 0) {
+    activeSimulationState = { ...defaultPresets[0] };
+  }
+
   return c.json({
     activePreset: activeSimulationState,
     availablePresets: defaultPresets
   });
 });
 
-// Endpoint allowing judges to update specific environment factors or change presets dynamically
 simulationRouter.post('/update', async (c) => {
   try {
     const body = await c.req.json();
     
-    // Merge the current state with the incoming user modifications from the UI
+    if (!activeSimulationState) {
+       activeSimulationState = { ...defaultPresets[0] };
+    }
+
     activeSimulationState = {
       ...activeSimulationState,
       ...body
     };
 
-    console.log(`[Simulation State Updated]: Switched to preset config -> ${activeSimulationState.name}`);
+    console.log(`[Simulation State Updated]: Switched to config -> ${activeSimulationState!.name}`);
     return c.json({ success: true, updatedState: activeSimulationState });
   } catch (error) {
     return c.text("Invalid configuration object payload.", 400);
