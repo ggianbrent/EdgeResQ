@@ -1,11 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, ArrowUp } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-grid-pattern opacity-40" />
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-gradient-radial from-resibo-emerald/6 via-transparent to-transparent rounded-full blur-3xl" />
@@ -58,11 +58,11 @@ export default function HeroSection() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <a
-            href="#sandbox"
+            href="#phone-console"
             className="group flex items-center gap-2 px-8 py-3.5 rounded-xl bg-gradient-to-r from-resibo-emerald to-resibo-blue text-white font-semibold text-sm shadow-lg shadow-resibo-emerald/20 hover:shadow-resibo-emerald/30 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
           >
             Try the Simulator
-            <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
+            <ArrowUp className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />
           </a>
           <a
             href="#problem"
