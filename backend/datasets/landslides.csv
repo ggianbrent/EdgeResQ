@@ -1,0 +1,676 @@
+id,year,date,latitude,longitude,magnitude,location,trigger,category,fatalities,source
+6436,1988,1988-11-07,13.5107,123.0319,medium,Sta. Rosa del Sur,continuous_rain,landslide,0,Philippine Daily Inquirer
+6418,2004,2004-11-29,14.6568,121.6009,medium,"Barangay Tignoan in Real town, Quezon province",tropical_cyclone,landslide,100,Philippine Daily Inquirer
+9594,2006,2006-02-21,10.3521,125.1085,large,Guinsaugon,monsoon,mudslide,84,US Department of State
+9,2007,2007-01-11,7.5314,126.013,medium,"Inupuan in Barangay Mainit, Nabunturan, Compostela Valley Province",unknown,landslide,6,Sun Star Online
+14,2007,2007-01-17,8.6184,125.6732,medium,"Surigao Sur, Agusan del Sur",rain,landslide,,balita.ph
+15,2007,2007-01-18,17.1167,120.917,medium,"Barangay Dalican in Bontoc, Mt. Province",rain,landslide,5,Manila standard today.com
+120,2007,2007-07-10,7.8098,125.4498,medium,Mt. Diwalwal,rain,landslide,,RadioAustralia.net
+121,2007,2007-07-11,9.75,122.5,medium,Sipalay City,rain,landslide,26,Visayan Daily Star
+125,2007,2007-07-13,8.9697,125.5593,medium,Agusan del Norte,unknown,landslide,,gmanews.tv
+153,2007,2007-08-02,10.3658,123.8897,medium,Cebu City,rain,landslide,,Globalnewspaper.inquirer
+156,2007,2007-08-04,16.3922,120.6794,medium,Itogon,rain,landslide,10,The Sun Star
+158,2007,2007-08-06,7.365123589,126.0356157,large,"Masara in Maco, Compostela Valley",rain,landslide,6,GMA News
+164,2007,2007-08-08,16.4357,120.5763,medium,Baguio City,rain,landslide,1,gmanews.tv
+184,2007,2007-08-14,10.15,123.619,medium,Carcar City,construction,complex,1,Global Nation Inquirer
+262,2007,2007-09-11,11.0333,122.2,medium,"Valderama, Antique",rain,landslide,1,The Sun Star
+267,2007,2007-09-17,9.9242,123.1706,medium,"Barangay Pinalubngan, Tayasan town, in northern Negros Oriental",rain,landslide,,Visayan Daily Star
+288,2007,2007-09-20,10.6,122.6167,medium,"Poblacion village in Jordan town, Guimaras province",rain,landslide,,gmanews.tv
+275,2007,2007-09-20,7.364469237,126.0353778,large,"Mining village in Maco, Compostela Valley",rain,complex,9,balita
+287,2007,2007-09-29,16.8333,121.1167,medium,"Sitio Upper Pitawan in Barangay O-ong in Hingyon town, Ifugao province",rain,landslide,,gmanews.tv
+289,2007,2007-10-02,14.889,120.864,medium,Angat River in Barangay Lumang Bayan in Plaridel town,tropical_cyclone,landslide,,Inquirer.net
+309,2007,2007-10-14,10.3333,123.0333,medium,"Barangay Sag-ang, La Castellana",rain,lahar,,Visayan Daily Star
+315,2007,2007-10-17,12.75,124.033,large,"Irosin town in Sorsogon province, Bulusan Volcano",rain,complex,,gmanews.tv
+321,2007,2007-10-19,16.3183,120.5519,medium,"Kennon Road in Camp 6, Tuba",continuous_rain,landslide,5,abs-cbnnews.com
+330,2007,2007-10-28,13.7,124.35,large,"Baras Town Virac, Catanduanes Province",rain,landslide,,Inquirer.net
+335,2007,2007-10-29,13.4,123.3667,medium,Bicol Region,rain,landslide,,People's Daily Online
+347,2007,2007-11-04,16.3748,120.6101,medium,Halsema Highway leading to Mountain Province,tropical_cyclone,complex,,Globalnewspaper.inquirer
+348,2007,2007-11-04,13.7143,124.3807,medium,"Catanduanes, Virac-San Miguel-Viga-Panganiban-Bagamanoc-Caramoan-San Andres-Virac Section Road, Agban Section along Baras-Gigmoto-Viga Road",rain,landslide,,News.Balita
+355,2007,2007-11-13,11.1719,125.5245,medium,Quinapondan-Buenavista junction of the road stretching from Marabut-Lawaan-Balangiga-Giporlos Quinapondan Road,rain,landslide,,PIA.gov
+362,2007,2007-11-19,9.686187255,125.570322,medium,Tagana-an town,tropical_cyclone,landslide,3,GMA News
+364,2007,2007-11-19,9.630751852,125.5700193,medium,Surigao del Norte province's mining town of Placer,tropical_cyclone,complex,2,Herald Tribune
+359,2007,2007-11-19,9.762920707,125.5033192,medium,Surigao City,tropical_cyclone,landslide,2,Herald Tribune
+363,2007,2007-11-19,13.6068,124.2856,medium,"Catanduanes, Barangay Balongbong in Bato town and between Barangays Banog Banog and Asqad in San Andres town",tropical_cyclone,landslide,,Inquirer.net
+361,2007,2007-11-19,12.5054,125.0039,medium,"National Highway at Barangay Libas, Lavezares, Northern Samar",tropical_cyclone,landslide,2,WowPhilippines
+360,2007,2007-11-19,13.2989,123.8,medium,"Barangay Mataas in Cagraray Island, Bacacay, Albay",tropical_cyclone,landslide,3,Inquirer.net
+366,2007,2007-11-20,10.3789,123.8514,medium,highway linking Cebu City to Balamban town,tropical_cyclone,landslide,,Inquirer.net
+370,2007,2007-11-23,14.4882,121.3088,medium,"Pililla town, Rizal Province",rain,landslide,,gmanews.tv
+369,2007,2007-11-23,13.949,124.21,medium,"Virac (and other towns), Catanduanes province",tropical_cyclone,landslide,,gmanews.tv
+371,2007,2007-11-24,13.7856,124.1604,medium,San Andres-Caramoran road up to Barangay Puting Baybay,tropical_cyclone,landslide,2,Catanduanes Tribune
+373,2007,2007-11-25,17.75,121.25,medium,Kalinga province,rain,landslide,,UK Reuters - AlertNet.org
+374,2007,2007-11-26,18.5038,120.9096,medium,boundary of Ilocos Norte and Cagayan province,rain,landslide,1,gmanews.tv
+407,2008,2008-01-03,10.1831,125.1251,medium,road between Himayangan and Liloan,rain,landslide,,pia
+406,2008,2008-01-03,10.0374,125.2172,medium,road between Estela and Pintuyan,rain,landslide,,pia
+408,2008,2008-01-03,10.3904,124.9851,medium,Pancho Villa and Kahupian villages in Sogod,rain,landslide,,pia
+424,2008,2008-01-14,7.0932,125.5583,medium,"Matina Pangai, near Davao City",rain,landslide,,sunstar
+430,2008,2008-01-16,7.8253,126.0367,medium,"Mt. Diawata, Moncayo",rain,landslide,,newsinfo.inquirer
+437,2008,2008-01-31,7.8339,125.5986,medium,"Purok, near Mt. Diwata",rain,landslide,,sunstar
+454,2008,2008-02-15,11.7548,125.4606,medium,San Julian,rain,landslide,,pia
+457,2008,2008-02-17,12.0478,125.4357,medium,All of Samar affected,rain,landslide,11,newsinfo.inquirer
+459,2008,2008-02-19,13.8701,124.3101,medium,"roads from San Miguel to Viga and from Virac to Pandan, Catanduanes",rain,landslide,,newsinfo.inquirer
+461,2008,2008-02-21,7.8953,123.8436,medium,"Salvador, Mindanao",rain,landslide,6,khaleejtimes
+462,2008,2008-02-21,13.6944,123.7851,medium,Albay province,rain,landslide,1,news.monstersandcritics
+464,2008,2008-02-23,7.1633,125.8992,medium,"Barangay Kingking, Pantukan town, Composta Valley",rain,landslide,1,newsinfo.inquirer
+466,2008,2008-02-25,14.6394,121.0922,small,Marikina,rain,landslide,2,gmanews
+474,2008,2008-03-07,10.7349,122.9747,medium,"San Carlos City to Bacolod City, Negros Occidental",rain,landslide,,newsinfo.inquirer
+482,2008,2008-03-20,6.5309,125.4616,medium,"riverside in Santa Maria, Davao del Sur",downpour,landslide,4,GMA News
+520,2008,2008-05-02,10.4014,123.8827,medium,"Sinsin, Babag, Sirao and Guba, Cebu City",rain,landslide,,globalnation.inquirer
+527,2008,2008-05-07,10.5339,123.7183,medium,"sitio Nangka, barangay Sinsin, Cebu City",continuous_rain,complex,,globalnation.inquirer
+533,2008,2008-05-13,9.2903,123.26,medium,"Valencia, Negros Oriental",rain,landslide,,abs-cbnnews
+534,2008,2008-05-14,9.2404,123.2211,medium,"Bacong and Dauin and other villages in the area, Negros Oriental",rain,landslide,,abs-cbnnews
+537,2008,2008-05-17,11.0551,122.4742,medium,Western Visayas and Panay,tropical_cyclone,landslide,,news.xinhuanet
+538,2008,2008-05-17,16.3639,120.6769,medium,"City Camp Lagoon; Itogon, Benguet",tropical_cyclone,landslide,1,mb
+541,2008,2008-05-18,16.4956,120.832,medium,"Benguet, landslides closed: Guiset-Ambuklao-Guirrel in Kabayan and Bokod towns, Dalupirip and Twin River in Itogon town, Kennon Road in Tuba, and Palew in Tublay; The Barangay Pakpakitan section of the Halsema Highway in Buguias town was closed; Sitios Toll Gate, Kiangan, Mill Site, Power and Green Valley in Barangay Camp 6 along Kennon Road",tropical_cyclone,landslide,12,newsinfo.inquirer
+542,2008,2008-05-18,16.7489,120.7967,medium,"Benguet, The Barangay Pakpakitan section of the Halsema Highway in Buguias town was closed",tropical_cyclone,landslide,0,newsinfo.inquirer
+553,2008,2008-05-24,10.3472,123.8852,medium,"Sitio Sudlon Riverside, Barangay Lahug, Cebu City",downpour,landslide,,sunstar
+557,2008,2008-05-29,14.7231,121.2541,medium,sub-village in Antipolo City in Rizal province,downpour,landslide,,gmanews
+566,2008,2008-06-02,10.33602912,123.8359355,medium,"Pamutan, Cebu City",rain,complex,,Sun Star
+573,2008,2008-06-06,10.3114,123.9013,medium,"Tagba-o village, Cebu City",rain,landslide,,gmanews
+601,2008,2008-06-21,10.26,123.08,medium,Negros Occidental,tropical_cyclone,landslide,,news.au
+599,2008,2008-06-21,6.2189,124.6815,medium,"Denlag village in Lake Sebu town, South Cotabato",tropical_cyclone,landslide,1,abs-cbnnews
+600,2008,2008-06-21,7.1514,124.2396,medium,"Cotabato city, Mindanao",tropical_cyclone,complex,2,kansascity
+607,2008,2008-06-24,6.9517,121.9823,medium,"Maasin, ZAMBOANGA city",tropical_cyclone,landslide,2,GMA News
+616,2008,2008-06-29,9.53,123.31,medium,"Escaltam, Barangay (village) Poblacion, Samboan, Cebu City",downpour,landslide,4,newsinfo.inquirer
+625,2008,2008-07-02,14.47,121.05,medium,"Bai Sarifinang village, Bagumbayan town , Sultan Kudarat province",downpour,landslide,2,gmanews
+673,2008,2008-07-27,17.58,120.7744,medium,"Northern Luzon, Baay Bridge, Ambalading, Salacoop bridge; Ilocos",tropical_cyclone,landslide,,newsinfo.inquirer
+677,2008,2008-07-29,18.2,120.65,medium,"Ilocos Norte, Ilocos Sur and La Union, northern Luzon",tropical_cyclone,landslide,1,news.xinhuanet
+685,2008,2008-08-04,17.4458,121.4196,medium,Abra-Cervantes road and the Mt. Province-Cagayan Road,tropical_cyclone,landslide,,newsinfo.inquirer
+726,2008,2008-08-17,16.95,121.045,medium,"Barangay Sumegar, Banaue town in Ifugao province",rain,landslide,,abs-cbnnews
+736,2008,2008-08-20,16.9,120.4525,medium,"Barangay Porporikel, Sudipan, La Union",tropical_cyclone,landslide,1,newsinfo.inquirer
+734,2008,2008-08-20,16.316,120.7414,medium,"Ucab village, Itogon, Benguet",tropical_cyclone,landslide,5,gmanews
+735,2008,2008-08-20,16.426,120.5823,medium,"Pinsao, Baguio, Benguet",tropical_cyclone,landslide,1,gmanews
+739,2008,2008-08-22,6.133,125.0245,medium,Koronadal City in South Cotabato,downpour,landslide,,abs-cbnnews
+778,2008,2008-09-06,7.375,125.87,medium,"Maco town in southern Mindanao island, Poblacion Masara",rain,landslide,25,afp.google
+799,2008,2008-09-20,13.757,124.379,medium,"San Miguel to Viga, Catanduanes province",tropical_cyclone,landslide,,newsinfo.inquirer
+805,2008,2008-09-22,16.379,120.6,medium,"Kennon Road, Camp 7",tropical_cyclone,landslide,,news.balita
+806,2008,2008-09-22,16.427,120.587,medium,"Barangay Surong Guisad, Baguio City",tropical_cyclone,landslide,2,abs-cbnnews
+810,2008,2008-09-23,18.23,120.6,medium,"Manila North Road Ilocos Norte section, Itogon Dalupirip Road",tropical_cyclone,complex,,gmanews
+808,2008,2008-09-23,16.39,120.66,medium,"Ucab, Itogon, Benguet",tropical_cyclone,landslide,,gmanews
+809,2008,2008-09-23,16.455,120.56,medium,"Kesbeng, Poblacion, La Trinidad, Benguet",tropical_cyclone,landslide,,gmanews
+814,2008,2008-09-24,14.675,121.15,medium,"Lower Pulang Lupa, Barangay (village) Sto. Niño in San Mateo, Rizal",downpour,landslide,2,newsinfo.inquirer
+825,2008,2008-10-02,12.58,122.29,medium,Romblon,tropical_cyclone,landslide,,newsinfo.inquirer
+844,2008,2008-10-14,10.1203,123.6028,medium,"Barangay Guadalupe, Sitio Dakit",downpour,complex,,sunstar
+894,2008,2008-11-20,8.44,126.34,medium,"Purok 17, Tinago district, Mt. Diwata",downpour,landslide,,newsinfo.inquirer
+893,2008,2008-11-20,7.8166,126.05,medium,"village of Upper Ulip, Monkayo in Compostela Valley province (at foot of Mount Diwat), 930 kilometres south of Manila",downpour,complex,6,iol
+902,2008,2008-11-23,16.0769,121.7536,medium,"Baler-Casiguran highway, Aurora Province",downpour,landslide,,abs-cbnnews
+916,2008,2008-12-07,13.6862,124.264,medium,Barangay Paraiso in San Miguel town in Catanduanes,downpour,landslide,,philstar
+917,2008,2008-12-07,13.7769,124.2758,medium,"Virac-Vega Road section, Catanduanes",downpour,landslide,,philstar
+918,2008,2008-12-08,12.1969,124.5528,medium,"Barangays Cabacungan and Mag-ubay in Calbayog City, Eastern Samar",continuous_rain,landslide,,philstar
+919,2008,2008-12-08,12.282,124.6167,medium,road from Calbayog to Catarman through the Lope de Vega section,downpour,landslide,,philstar
+920,2008,2008-12-08,12.5142,125.1598,medium,between the towns of Mapanas and Palapag towns,downpour,rock_fall,,philstar
+921,2008,2008-12-10,7.704506691,126.142273,medium,"village of Ngan, southern Compostela Valley",continuous_rain,landslide,3,RTT News
+951,2008,2008-12-26,7.8474,126.0938,medium,"Mt. Diwata in Monkayo, Compostela Valley",downpour,landslide,,newsinfo.inquirer
+955,2009,2009-01-02,12.5655,124.0419,medium,"Gadgaron village of Matnog town, Sorsogon",downpour,landslide,0,ABS-CBN News
+967,2009,2009-01-11,8.2101,126.2848,medium,near Bislig city on the southern island of Mindanao,downpour,landslide,4,abc
+970,2009,2009-01-15,7.1426,125.4782,medium,Davao (A minor landslide temporarily blocked a highway in Davao Oriental ),downpour,landslide,0,Inquirer.net
+980,2009,2009-02-07,9.29,123.226,medium,Barangay Sagbang in Valencia town,downpour,landslide,2,GMA News Online
+1018,2009,2009-05-05,12.7894,123.8635,large,"Brgy. Hubo, Magallanes, Sorsogon",tropical_cyclone,landslide,21,mb.com
+1021,2009,2009-05-07,16.8256,121.091,medium,"Kiangan, Luzon island",tropical_cyclone,complex,12,The Daily Star
+1028,2009,2009-05-18,7.2,126.046,large,"Napnapan, Pantukan (ComVal landslide ) Compostela Valley province, around Mount Diwata",rain,mudslide,26,headlinesindia
+1042,2009,2009-06-23,8.4539,124.6193,medium,"Cagayan de Oro, Philippines",tropical_cyclone,landslide,2,gulfnews
+1068,2009,2009-07-31,14.6046311,121.1751292,medium,Tanglaw Village in Barangay San Isidro in Antipolo City,downpour,landslide,2,GMA News
+1071,2009,2009-08-06,16.392,120.5996,medium,"Kennon Road, Barangay Camp 8",tropical_cyclone,landslide,3,pinoyherald
+1075,2009,2009-08-08,10.8111,122.2686,large,"Igtuble, Tubungan, Iloilo",tropical_cyclone,complex,0,News Today
+1073,2009,2009-08-08,16.40331346,120.589519,large,Baguio City,tropical_cyclone,landslide,15,GMA News
+1123,2009,2009-08-24,10.3454,123.8998,medium,"sitio Cantipla 2, barangay Tabunan, Cebu City",downpour,mudslide,,globalnation.inquirer
+1146,2009,2009-09-08,14.1939,121.1481,medium,"Sitio Camcaman in Real village in Calamba City, Laguna",tropical_cyclone,landslide,2,gmanews
+983,2009,2009-09-09,14.545,121.56,medium,"Sitio Camcaman in Real village in Calamba City, Laguna",downpour,landslide,2,GMA News Online
+1151,2009,2009-09-09,14.194,121.1481,medium,"Sitio Camcaman in Real village in Calamba City, Laguna",downpour,landslide,2,gmanews
+1150,2009,2009-09-09,15.2662,120.2051,medium,"Blanco Mining, Botolan, Zambales",tropical_cyclone,landslide,3,abs-cbnnews
+1159,2009,2009-09-12,16.0667,120.9167,medium,"Putlan, on the Nueva Ecija-Cagayan Valley Road",tropical_cyclone,complex,,northphiltimes.blogspot
+1160,2009,2009-09-12,17.27,121.0536,medium,"Guinaang village in Pasil town, Kalinga province, North Luzon",tropical_cyclone,landslide,,gmanews
+1161,2009,2009-09-12,17.3349,121.0364,medium,"Abra-Kalinga Road, Cordilleras, between Abra and Kalinga, Luzon",tropical_cyclone,landslide,,mb
+1162,2009,2009-09-13,14.2138,121.0105,medium,"Silang town in Cavite province (Block 1 Excess Lot, Barangay Anahaw 1, Silang Cavite)",downpour,landslide,2,abs-cbnnews
+1191,2009,2009-09-26,16.5702,120.5204,medium,"Kabayan town, Barangay Ballay",tropical_cyclone,landslide,1,newsinfo.inquirer
+1193,2009,2009-09-26,14.601,120.9762,medium,Manilla,tropical_cyclone,landslide,,bloomberg
+1190,2009,2009-09-26,15.2011,120.741,medium,"Mt. Arayat, San Juan Baño Village, Pampanga Province",tropical_cyclone,complex,14,newsinfo.inquirer
+1192,2009,2009-09-26,16.7432,120.8269,large,Barangay Katlubong in Buguias,tropical_cyclone,landslide,1,newsinfo.inquirer
+1196,2009,2009-09-27,14.6759,121.2397,medium,Antipolo City,tropical_cyclone,landslide,17,bloggen
+1199,2009,2009-09-29,7.1904,124.5335,medium,"Midsayap town, North Cotabato",rain,landslide,,tempo
+1207,2009,2009-10-01,13.8193,124.1754,medium,Barangay Dariao in Caramoran,tropical_cyclone,landslide,,newsinfo.inquirer
+1216,2009,2009-10-03,16.3452,120.689,medium,"Sitio Manganese in Ampukao village in Itogon town, Benguet province (",tropical_cyclone,landslide,7,torontosun
+1215,2009,2009-10-03,16.5364,120.8512,medium,Benguet,tropical_cyclone,landslide,12,alertnet
+1221,2009,2009-10-04,16.4564,120.5855,medium,"Beckel village in La Trinidad town, Benguet",tropical_cyclone,landslide,5,gmanews
+1223,2009,2009-10-05,16.402,120.597,medium,"Lower Kitma, Marcos highway in Tuba town, Benguet province, near Baguio City",tropical_cyclone,landslide,8,gulfnews.com
+1238,2009,2009-10-08,16.9645,120.8147,medium,Bunga in Tadian town,tropical_cyclone,landslide,3,gmanews
+1242,2009,2009-10-08,16.9413,120.9074,medium,"Baguio-Bontoc Road, Km 378+900, Gonogan section km 375+700, Palingao section km 375+000, Sabangan section km 345+000 - 356+000",tropical_cyclone,landslide,0,abs-cbnnews
+1234,2009,2009-10-08,16.4064,120.5583,medium,"Barangay Irisan, Baguio City",tropical_cyclone,mudslide,11,gmanews
+1243,2009,2009-10-08,17.1246,121.3148,medium,Oc. Talubin-Baring-Natonin-Paracelis-Callacad Road,tropical_cyclone,landslide,0,abs-cbnnews
+1231,2009,2009-10-08,16.9643,120.8163,medium,"Sitio Bulala, Kayan East village in Tadian, Mt. Province",tropical_cyclone,landslide,50,gmanews
+1247,2009,2009-10-08,18.4293,121.0796,medium,Km 692+020 - km 672+600 and km 659+300,tropical_cyclone,landslide,0,abs-cbnnews
+1232,2009,2009-10-08,16.8828,120.7802,medium,"Mankayan town, Barangay Tabio",tropical_cyclone,landslide,26,gmanews
+1236,2009,2009-10-08,16.5127,120.6336,medium,Tublay town,tropical_cyclone,landslide,7,gmanews
+1230,2009,2009-10-08,16.4016,120.5967,large,"Baguio City, Cordillera Region",tropical_cyclone,landslide,50,news.yahoo
+1237,2009,2009-10-08,16.4072,120.5829,medium,Dominican Hill,tropical_cyclone,landslide,3,newsinfo.inquirer
+1241,2009,2009-10-08,14.5767,121.4432,medium,"Marikina Infanta Road, Km 47",tropical_cyclone,landslide,0,abs-cbnnews
+1244,2009,2009-10-08,17.4541,121.2284,medium,"Kalinga-Abra Rd, Ableg Balenciago Road Panitikian Section",tropical_cyclone,landslide,0,abs-cbnnews
+1245,2009,2009-10-08,17.5632,121.218,medium,"Balbalan-Pinukpuk Road, Km 486",tropical_cyclone,landslide,0,abs-cbnnews
+1235,2009,2009-10-08,16.4597,120.5809,large,"Buyagan village, La Trinidad Township",tropical_cyclone,landslide,7,news.yahoo
+1248,2009,2009-10-08,18.5005,120.8417,medium,"Km 619+750, Near Dumalneg",tropical_cyclone,landslide,0,abs-cbnnews
+1239,2009,2009-10-08,16.5713,120.7325,medium,"Kilometer 17 in Atok, Benguet,",tropical_cyclone,landslide,2,newsinfo.inquirer
+1246,2009,2009-10-08,17.6424,121.3254,medium,Damlinuno section and Cagaluan section of Calanan-Pinukpik-Abbut Rd,tropical_cyclone,landslide,0,abs-cbnnews
+1240,2009,2009-10-08,16.7449,120.8252,medium,Bugias town,tropical_cyclone,landslide,2,gmanews
+1233,2009,2009-10-08,16.4234,120.5901,medium,Barangay Cresencia along Bokawkan Road in downtown Baguio City,tropical_cyclone,mudslide,12,newsinfo.inquirer
+1249,2009,2009-10-09,16.4664,120.5746,large,"Barangay Puguis, La Trinidad, Benguet",tropical_cyclone,landslide,104,newsinfo.inquirer
+1250,2009,2009-10-09,16.4487,120.5747,large,"Little Kibungan on Longlong Road in Barangay Puguis, La Trinidad township, Benguet",tropical_cyclone,complex,85,news.yahoo
+1251,2009,2009-10-09,16.4605,120.5765,medium,"Poblacion, La Trinidad, Benguet",tropical_cyclone,landslide,12,newsinfo.inquirer
+1252,2009,2009-10-09,16.4992,120.566,medium,"Balili and Bineng villages, La Trinidad, Benguet",tropical_cyclone,landslide,0,newsinfo.inquirer
+1261,2009,2009-10-15,16.4946,120.6524,medium,Km 18 of the Halsema Highway in Tublay town,tropical_cyclone,landslide,0,GMA News
+1336,2009,2009-11-24,8.9196,124.7837,medium,Binuangan,tropical_cyclone,landslide,0,businessmirror.com
+1335,2009,2009-11-24,8.8604,124.7893,medium,Salay,tropical_cyclone,landslide,0,businessmirror.com
+1333,2009,2009-11-24,8.7122,124.7653,medium,Barangays Hermano in Balingasag,tropical_cyclone,landslide,0,businessmirror.com
+1329,2009,2009-11-24,8.5008,124.4309,medium,Alubijid,tropical_cyclone,landslide,0,businessmirror.com
+1327,2009,2009-11-24,6.7916,125.1489,medium,Magsaysay,tropical_cyclone,landslide,0,businessmirror.com
+1331,2009,2009-11-24,8.577,124.785,medium,Villanueva,tropical_cyclone,landslide,0,businessmirror.com
+1332,2009,2009-11-24,8.7031,124.7439,medium,"Punta Gorda, Barangay in Balingasag",tropical_cyclone,landslide,0,businessmirror.com
+1326,2009,2009-11-24,8.6542,124.7556,medium,Jasaan town in Misamis Oriental province,tropical_cyclone,landslide,3,abs-cbnnews
+1337,2009,2009-11-24,8.9626,124.8514,medium,Balingoan,tropical_cyclone,landslide,0,businessmirror.com
+1334,2009,2009-11-24,8.8152,124.8293,medium,Lagonglong,tropical_cyclone,landslide,0,businessmirror.com
+1338,2009,2009-11-24,9.826,125.6095,medium,"Surigao City, Caraga region of Northern Mindanao",tropical_cyclone,landslide,0,gmanews
+1330,2009,2009-11-24,8.5419,124.763,medium,Tagoloan,tropical_cyclone,landslide,0,businessmirror.com
+1339,2009,2009-11-24,10.3456,123.8969,medium,Metro Cebu,tropical_cyclone,landslide,0,philstar
+1328,2009,2009-11-24,8.4359,124.5196,medium,Opol,tropical_cyclone,landslide,0,businessmirror.com
+1340,2009,2009-11-25,9.8964,123.42,medium,Sitio Roosevelt in the mountain barangay of Busay (,tropical_cyclone,landslide,0,philstar
+1385,2010,2010-01-04,10.1,125.6,medium,"Dinagat island, southern Philippines",downpour,landslide,2,philstar
+1406,2010,2010-01-18,8.5055,125.7407,medium,Agusan del Sur,downpour,landslide,0,mb
+1419,2010,2010-01-20,6.2644,125.6678,medium,"Sitio Lapuan in Barangay Lanao in Don Marcelio town, Davao del Sur",downpour,landslide,0,newsinfo.inquirer
+1496,2010,2010-02-10,10.7667,123.9833,medium,barangay of Binaliw in Cebu City,downpour,landslide,0,globalnation.inquirer
+1794,2010,2010-04-29,16.3335,120.6166,medium,"Near camps 4 and 5, Kennon Rd., Benguet Province, Luzon",downpour,landslide,0,gmanews
+1902,2010,2010-05-26,16.6085,120.6365,medium,"Sibuan Otong road(?), Barangay Sibuan(?), near San Fernando City, La Union",downpour,landslide,0,mb
+1907,2010,2010-05-27,16.4003,120.5876,medium,"house near Marcos Highway, Santo Tomas, Baguio City",downpour,landslide,0,abs-cbnnews
+1927,2010,2010-05-31,14.836,120.2761,medium,"Barangay Kalakan, Olongapo",rain,landslide,3,subictimes.com
+2005,2010,2010-06-20,7.5048,124.3113,medium,"near matanog and Buldon and Barira, Mindanao island",downpour,landslide,0,philstar
+2019,2010,2010-06-26,13.9457,121.1622,medium,"TM Kalaw Street, Barangay 3, Lipa City",unknown,landslide,1,abs-cbnnews
+2077,2010,2010-07-14,14.0728,121.5082,medium,"Mt Banahaw, elevation 1800 m, 4 km long to villages Palola(?), Tinamnam(?) and Manasa(?), near Lucban",tropical_cyclone,landslide,0,newsinfo.inquirer
+2076,2010,2010-07-14,14.1169,120.9326,medium,Tagaytay city,tropical_cyclone,landslide,1,google
+2082,2010,2010-07-15,6.3665,124.7338,medium,"Surallah town, South Cotabato",tropical_cyclone,landslide,0,philstar
+2153,2010,2010-07-28,16.91792918,121.0580434,medium,"Patilong, Banaue, Ifugao province",downpour,complex,1,ABS-CBN
+2251,2010,2010-08-15,16.9752,120.911,medium,"Halsema highway, Mt. Data to Bontoc section, Gonogon(?), Sabangan town, Cordillera",downpour,complex,0,mb
+2255,2010,2010-08-16,7.36,122.1865,medium,"Lansones rd(?) and also Latap rd(?), near Zamboanga city,",downpour,landslide,0,zamboanga.nuberosa
+2319,2010,2010-08-24,10.26707152,123.8299199,medium,"sitio Burlas(?), Lagtang, Talisay city",downpour,rock_fall,0,globalnation.inquirer
+2318,2010,2010-08-24,10.2736,123.818,medium,"sitio Crasher(?), barangay Lawaan-3, Talisay city",downpour,landslide,0,globalnation.inquirer
+2320,2010,2010-08-24,10.26604714,123.8311893,medium,"sitio Tiguib(?), barangay Lawaan-3, Talisay city",downpour,rock_fall,0,globalnation.inquirer
+2355,2010,2010-08-28,17.0869,120.9762,medium,"Halsema highway,Gonogon, Bontoc",downpour,landslide,0,usnewslasvegas
+2363,2010,2010-08-30,16.4979,120.6559,medium,"Halsema highway, Tublay, Benguet",downpour,rock_fall,0,usnewslasvegas
+2361,2010,2010-08-30,16.3666,120.6832,medium,"provincial roads in Itogon, Benguet",downpour,landslide,0,usnewslasvegas
+2362,2010,2010-08-30,16.3453,120.5567,medium,"road to Tubayao on top of Mount Santo Tomas, Tuba, Benguet",downpour,landslide,0,usnewslasvegas
+2367,2010,2010-08-31,17.4012,121.3034,medium,"Bontoc Road(?), Ilocos Sur Road(?), and Mountain Province-Cagayan (via Tabuk) Enrile Road(?), northern Luzon",tropical_cyclone,landslide,0,gmanews
+2376,2010,2010-09-03,16.9729,120.6294,medium,"road between Suyo and Cervantes, Ilocos Sur, Luzon",tropical_cyclone,landslide,0,mb
+2409,2010,2010-09-10,6.4791,124.8142,medium,"Sitio Acub(?), San Isidro village(?), Koronadal city, South Cotabato province",downpour,landslide,5,straitstimes
+2582,2010,2010-10-10,10.2863,123.8533,medium,"Barangay (village) Basak-Pardo, Cebu City",downpour,mudslide,0,newsinfo.inquirer
+2584,2010,2010-10-10,10.3355,123.9054,medium,Mandaue City,downpour,mudslide,0,mb
+2583,2010,2010-10-10,10.3325,123.9032,medium,Cebu City,downpour,mudslide,0,mb
+2588,2010,2010-10-11,8.2036,124.9292,medium,"Sitio Lumloyao, Barangay Lupiagan, Sumilao, Bukidnon",downpour,landslide,5,abs-cbnnews
+2597,2010,2010-10-15,10.1833,123.6833,medium,sitio Mahayahay in barangay Apas,downpour,landslide,0,globalnation.inquirer
+2599,2010,2010-10-15,10.3156,123.8955,medium,Camputhaw,downpour,landslide,0,globalnation.inquirer
+2603,2010,2010-10-16,10.3336,123.8978,medium,sitio Bakilid in barangay Lahug,tropical_cyclone,landslide,0,The Freeman
+2601,2010,2010-10-16,10.395,123.9153,medium,"Barrangay Pulang Bato (Pulangbato), Cebu",tropical_cyclone,landslide,0,The Freeman
+2602,2010,2010-10-16,10.34,123.9275,medium,Sapangdaku,tropical_cyclone,landslide,0,philstar
+2600,2010,2010-10-16,9.7548,123.3459,medium,"National highway in barangay Legaspi, Alegria",tropical_cyclone,landslide,0,globalnation.inquirer
+2607,2010,2010-10-17,10.57,123.72,medium,"barangay Kalunasan, Cebu",tropical_cyclone,landslide,0,The Freeman
+2608,2010,2010-10-17,10.77,123.98,medium,"Barrangay Binaliw, Cebu",tropical_cyclone,landslide,0,The Freeman
+2612,2010,2010-10-18,17.9209,121.2194,medium,"Kabugao National Road, barangay Lenneng in Kabugao, Apayao province",tropical_cyclone,landslide,0,abs-cbnnews
+2626,2010,2010-10-18,17.5541,121.2368,medium,"Balbalan –Pinukpuk rd, Kalinga province, Cordillera administrative region, Luzon",tropical_cyclone,landslide,0,cdrc-phil
+2634,2010,2010-10-18,16.4996,120.8329,medium,"Labey(?), Bokod, Panganan(?), Benguet province",tropical_cyclone,landslide,0,cdrc-phil
+2631,2010,2010-10-18,18.4281,121.0642,medium,"Claveria-Calanasan rd, Apayao province, CAR",tropical_cyclone,landslide,0,cdrc-phil
+2635,2010,2010-10-18,16.3671,120.6318,medium,"barangay Kias, Baguio city",tropical_cyclone,landslide,0,cdrc-phil
+2637,2010,2010-10-18,15.9949,121.6164,medium,"Dinadiawan-Madela Road(?), Calaocan(?), Dipaculao, Aurora, Region III, Luzon",tropical_cyclone,landslide,0,reliefweb
+2625,2010,2010-10-18,17.2826,121.1666,medium,"Gonogon(?)-Tinglayan rd, Kalinga province, Cordillera administrative region(CAR), Luzon",tropical_cyclone,landslide,0,cdrc-phil
+2616,2010,2010-10-18,10.3708,123.7619,medium,"Talisay City, sitio Telepono, barangay Manipis",downpour,landslide,0,globalnation.inquirer
+2614,2010,2010-10-18,16.0161,120.9637,medium,Mt. Province-Calanan Boundary-Calaan Road at Dalimono,tropical_cyclone,landslide,0,newsinfo.inquirer
+2628,2010,2010-10-18,17.6,121.3667,medium,"Junction Pinukpuk-Wagud(barangay in Pinukpuk) rd, Kalinga province, Cordillera administrative region, Luzon",tropical_cyclone,landslide,0,cdrc-phil
+2617,2010,2010-10-18,18.418,121.0613,medium,Kms 668 and 672 of Claveria-Calanasan Road,tropical_cyclone,landslide,0,skyscrapercity
+2613,2010,2010-10-18,18.012,121.171,medium,Apayao area,tropical_cyclone,landslide,0,newsinfo.inquirer
+2627,2010,2010-10-18,17.3592,121.461,medium,"Tabuk-Paracelis rd, Kalinga province, Cordillera administrative region, Luzon",tropical_cyclone,landslide,0,cdrc-phil
+2618,2010,2010-10-18,17.265,121.2088,medium,"Kilometer 378(?) of Halsema Highway (Gonogon section leading to Bontoc, Mountain Province)",tropical_cyclone,landslide,0,skyscrapercity
+2629,2010,2010-10-18,17.4147,121.1495,medium,"Pasil –Balbalan rd, Kalinga province, Cordillera administrative region, Luzon",tropical_cyclone,landslide,0,cdrc-phil
+2623,2010,2010-10-18,16.9623,121.2711,medium,"Mayoyao-Aguinaldo Road, Ifugao",tropical_cyclone,landslide,0,skyscrapercity
+2619,2010,2010-10-18,16.3712,120.6076,medium,Kennon Road,tropical_cyclone,rock_fall,0,skyscrapercity
+2620,2010,2010-10-18,16.5669,120.839,medium,Bokod-Kabayan Road,tropical_cyclone,landslide,0,skyscrapercity
+2630,2010,2010-10-18,16.8336,121.1151,medium,"roads to municipalities Aguinaldo, Hungduan, Mayoyao and Tinoc, Ifugao province",tropical_cyclone,landslide,0,cdrc-phil
+2633,2010,2010-10-18,17.5396,120.9956,medium,"Abra-Kalinga rd, Abra province, CAR",tropical_cyclone,landslide,0,cdrc-phil
+2621,2010,2010-10-18,16.4286,120.642,medium,Benguet-Nueva Vizcaya Road in Benguet,tropical_cyclone,landslide,0,skyscrapercity
+2624,2010,2010-10-18,17.4612,121.4255,medium,All roads leading to Kalinga,tropical_cyclone,landslide,0,skyscrapercity
+2638,2010,2010-10-18,16.91639749,121.0991576,medium,"Banaue, Ifugao, CAR",tropical_cyclone,mudslide,1,Reliefweb
+2636,2010,2010-10-18,16.5189,120.425,medium,"Guesset, Itogon",tropical_cyclone,landslide,0,pia
+2622,2010,2010-10-18,16.9648,121.2184,medium,"Kilometers 381 and 407 of the Banaue-Mayoyao-Alfonso Lista Road, Ifugao",tropical_cyclone,landslide,0,skyscrapercity
+2632,2010,2010-10-18,18.0167,121.1831,medium,"Lenneng(Liyyeng, barangay of Kabugao)-Kabugao rd, Apayao province, CAR",tropical_cyclone,landslide,0,cdrc-phil
+2615,2010,2010-10-18,16.9817,121.7753,medium,Mt. Province-Calanan Boundary-Calaan Road at Bannagao,tropical_cyclone,landslide,0,newsinfo.inquirer
+2641,2010,2010-10-19,10.38,123.89,medium,"Cebu City, barangay  Budlaan.",downpour,landslide,0,globalnation.inquirer
+2693,2010,2010-11-04,16.6619,121.6386,medium,"Libertad village, San Mariano municipality, Isabela province",downpour,landslide,4,abs-cbnnews
+2694,2010,2010-11-04,16.95,122.03,medium,"Dipusu, San Mariano municipality, Isabela province",downpour,landslide,1,newsinfo.inquirer
+2699,2010,2010-11-04,18.4149,121.0495,medium,Claveria-Calanasan Road in Apayao,downpour,landslide,0,sunstar
+2695,2010,2010-11-04,17.686,121.8726,medium,"Bayan Lapi(?), Penablanca municipality, Cagayan province, Luzon",downpour,landslide,1,news.smh
+2698,2010,2010-11-04,17.8101,120.9319,medium,"Conner-Cabugao Road, Cordillera Administrative Region(CAR), Luzon",downpour,landslide,0,sunstar
+2697,2010,2010-11-04,16.3071,121.9836,medium,"Casiguran municipality, Aurora province, Luzon",downpour,landslide,0,gmanews
+2696,2010,2010-11-04,17.5004,121.4292,medium,"Brookside(?), Bulanao village(?), Tabuk, Kalinga province, Luzon",downpour,landslide,1,gmanews
+2723,2010,2010-11-14,12.7512,124.0328,small,"Barangay Cogon(?), Irosin town, Bulusan volcano, Sorsogon",rain,lahar,0,abs-cbnnews
+2747,2010,2010-11-24,16.6604,120.9317,medium,"Vizcaya-Baguio alternate road (not through Dalton Pass), NCR",downpour,landslide,0,pia
+2789,2010,2010-12-07,10.232,123.7294,medium,"Sitio Buli(?), Barangay Mayana(?), Naga municipality, Cebu",downpour,landslide,0,mb
+2797,2010,2010-12-09,6.1458,124.8955,medium,"Villages around T'boli town, near Allah river",downpour,landslide,0,balita.ph
+2796,2010,2010-12-09,6.4111,124.8338,medium,"Barangay Lampari(?), Banga town, South Cotabato",downpour,landslide,0,balita.ph
+2800,2010,2010-12-10,10.294,123.8131,medium,"Barangay Lawaan(?), Talisay municipality",downpour,landslide,0,globalnation.inquirer
+2799,2010,2010-12-10,10.3177097,123.8475216,medium,"Sitio Lower Puti, Barangay Buhisan, South District Cebu municipality",downpour,landslide,,Inquirer Global Nation
+2802,2010,2010-12-10,10.182,123.6703,small,"barangay Cabatbatan(?), San Fernando municipality, Cebu province",downpour,landslide,0,cebuinfo.blogspot
+2801,2010,2010-12-10,10.3166,123.8452,medium,"Sitio Naga(?), barangay Pamutan(?), South District of Cebu municipality",downpour,landslide,0,cebuinfo.blogspot
+2810,2010,2010-12-12,8.0211,124.3133,medium,"Emie village(?), near Marawi City, Mindanao",downpour,landslide,0,mindanaoexaminer
+2857,2010,2010-12-17,17.8171,121.3106,medium,"Guinaang(?) and Manag(?) and Conner, Apayao, Cordillera",downpour,landslide,0,philstar
+2858,2010,2010-12-17,18.2216,121.0489,medium,"Calanasan and barangay Elena(?), Apayao, Cordillera",downpour,landslide,0,philstar
+2906,2010,2010-12-28,13.0785,123.8347,medium,Malobago in Manito town,downpour,landslide,0,abs-cbnnews
+2911,2010,2010-12-29,13.1004,123.8421,medium,"Barangay Pinapian (Tinapian) in Manito municipality, Albay Province",downpour,landslide,2,journal
+2914,2010,2010-12-30,7.9046,123.7227,medium,Lapinig and Dungguan,downpour,landslide,0,newsinfo.inquirer
+2922,2011,2011-01-01,11.7,125.0667,small,"Barangay San Rafael, Hinabangan, Samar",downpour,landslide,0,pia
+2923,2011,2011-01-01,13.4567,123.6793,medium,"Patitinan, Albay, Bicol",downpour,landslide,0,GMA News
+2928,2011,2011-01-02,7.824426765,126.1489178,medium,Mt. Diwalwal in Compostella Valley,downpour,landslide,1,indiavision
+2927,2011,2011-01-02,11.2462,124.9944,medium,"Tacloban City, Leyte province",downpour,landslide,0,IndiaVision
+2925,2011,2011-01-02,10.2833,125.0667,medium,Barangay Mayuga in Libagon town,downpour,landslide,0,pia
+2924,2011,2011-01-02,10.57172733,125.1066087,medium,Barangay Imelda of Silago town,downpour,landslide,,ABS-CBN
+2929,2011,2011-01-02,10.3128,125.1159,large,"Bulod-bulod, St. Bernard township on Leyte Island",downpour,landslide,3,Philippine Star
+2926,2011,2011-01-02,10.3861,124.98,medium,Barangay Pancho Villa in Sogod town,downpour,landslide,,ABS-CBN
+2932,2011,2011-01-03,6.9667,122.1,medium,"barangay Lumbangan, Zamboanga",downpour,mudslide,0,zamboangatoday
+2934,2011,2011-01-05,10.3094,125.0981,medium,"Barangy Tabon-tabon and Mahayag, St. Bernard, Southern Leyte",downpour,landslide,0,mb
+2944,2011,2011-01-07,9.1196,125.5339,medium,"Timbang(?) and other barangays of Caraga municipality, Mindanao",continuous_rain,landslide,1,pia
+2945,2011,2011-01-08,12.0311,124.9919,medium,"road in Barangay Hibacaan(?), on the way to San Jose de Buan, Samar island",downpour,landslide,0,mb
+3000,2011,2011-01-14,7.8705,126.3235,medium,"barangays Cabasagan(?) and San Jose(?), Boston municipality, east coast, Davao Oriental",downpour,landslide,0,Philippine Information Agency
+3008,2011,2011-01-16,9.5497,122.8812,medium,Southern Leyte,downpour,landslide,0,abs-cbnnews
+3037,2011,2011-01-17,7.92237225,126.270676,small,"some barangays in Boston municipality, east coast, Davao Oriental, Mindanao",downpour,landslide,,Philippine Information Agency
+3038,2011,2011-01-17,6.9374,125.4141,medium,"Barangay Darong, Santa Cruz, Davao",downpour,landslide,0,bworldonline
+3042,2011,2011-01-18,6.3333,124.95,medium,Davao,downpour,landslide,0,bworldonline
+3041,2011,2011-01-18,6.3879,124.7962,medium,"Lambo, South Cotabato",downpour,landslide,0,bworldonline
+3040,2011,2011-01-18,6.3666,124.7333,medium,"Surallah town, South Cotabato",downpour,landslide,0,bworldonline
+3045,2011,2011-01-20,13.1358,123.3608,medium,Bicol,downpour,landslide,0,newsinfo.inquirer
+3053,2011,2011-01-23,9.6941,125.5523,medium,"Laurel area(?) and barangay Aurora(?) , inland Taganaan(Tagana-an) municipality, Surigao del Norte",downpour,landslide,0,mb
+3054,2011,2011-01-23,10.0599,125.6266,medium,"Several towns in Dinagat Islands, Surigao del Norte",continuous_rain,landslide,0,mb
+3052,2011,2011-01-23,9.7244,125.4203,medium,"Barangay Banbanon(?), San Francisco, Surigao del Norte",downpour,landslide,0,pia
+3058,2011,2011-01-25,9.7177,124.3378,medium,"highway at Sitio Man-og(?), Purok 7(?), Barangay Tubo Monte(?), between Jagna town and Sierra Bullones town, Boholisland",downpour,landslide,0,mb
+3057,2011,2011-01-25,9.6389,124.0367,medium,"barangays Ugpong(?) and Canlasid(?), Loboc town, Bohol island",downpour,landslide,0,mb
+3059,2011,2011-01-25,10.3163,123.8529,medium,"near Sitio Cambao(?), river Inayawan and river Busay, Cebu city",downpour,landslide,0,mb
+3062,2011,2011-01-27,10.0884,124.981,small,"barangay Molopolo(?), Macrohon town, southern Leyte",downpour,landslide,0,globalnation.inquirer
+3063,2011,2011-01-27,10.3402,125.0778,small,"between villages Magkasag(?) and Punta(?), Libangon(Libagon) town, southern Leyte",downpour,landslide,0,globalnation.inquirer
+3064,2011,2011-01-27,10.3281,123.8538,medium,"Barangay Kalunasan(?), Cebu municipality",downpour,landslide,0,abs-cbnnews
+3074,2011,2011-01-30,8.0539,126.4037,medium,"Barangay Union(?), Lingig municipality, Surigao del Sur",downpour,landslide,0,mb
+3075,2011,2011-01-30,8.572,125.4908,medium,"Esperanza, Agusan del Sur",downpour,landslide,0,mb
+3078,2011,2011-01-31,8.9176,124.8974,medium,"Talisayan, Misamis Oriental",downpour,landslide,0,ubalert
+3084,2011,2011-02-02,9.543,125.4427,medium,"Masgad, Malimono town, Surigao Norte, Caraga region",downpour,landslide,3,gmanews
+3086,2011,2011-02-03,9.3059,125.8571,large,"Pantukan, Carrascal town, Surigao del Sur, Caraga region",downpour,landslide,5,abs-cbnnews
+3087,2011,2011-02-04,8.814,125.4336,medium,"Caraga region, Surigao del Sur",downpour,landslide,1,gmanews
+3089,2011,2011-02-05,10.4578,123.7756,medium,"Transcentral hwy, Balamban municipality, Cebu",downpour,landslide,0,globalnation.inquirer
+3199,2011,2011-03-11,7.217953309,126.1513837,medium,"Sitio Gumayan, Barangay Kingking, Pantukan, Compostela valley, Mindanao",downpour,mudslide,1,Inquirer
+3237,2011,2011-03-16,10.509,124.9789,medium,"Mahaplag-Sogod Road, Southern Leyte",downpour,landslide,0,gmanews
+3240,2011,2011-03-16,11.1345,124.9677,medium,"Palo town, Leyte province",downpour,landslide,0,philstar
+3236,2011,2011-03-16,11.2411,124.996,medium,"Cong. Artemio Mate Avenue, Tacloban City",downpour,landslide,0,Philippine Star
+3234,2011,2011-03-16,11.2535,124.9682,small,"Tigbao, Tacloban, Leyte",downpour,landslide,0,Journal Online
+3247,2011,2011-03-17,11.3,124.9667,medium,"barangay Cabalawan(Kabalawan), Tacloban municipality, Leyte province",downpour,landslide,7,philstar
+3246,2011,2011-03-17,10.6593,125.0546,medium,"Tadoc(?), Abuyog–Silago rd, Leyte",downpour,landslide,0,reliefweb
+7395,2011,2011-03-17,11.2529,124.9736,medium,Barangay Nulatula,rain,landslide,5,Philippine Star
+3245,2011,2011-03-17,11.811,125.1507,medium,"Road in Brgy. Patani(?) or Tenani(?), Paranas going to Eastern Samar",downpour,landslide,0,reliefweb
+7396,2011,2011-03-19,11.2326,124.9577,medium,"Salvacion, Tacloban",downpour,landslide,0,Journal Online
+3254,2011,2011-03-19,9.2171,126.1466,medium,"Cortex(Cortes) town, Surigao del Sur, Mindanao",downpour,landslide,0,9.gmanews
+7397,2011,2011-03-19,11.252,124.9599,medium,"Basper, Tacloban",downpour,landslide,0,Journal Online
+3256,2011,2011-03-20,10.6575,124.9658,small,"Maharlika(Pan-Philippine) Highway, Pangi village, Southern Leyte",downpour,landslide,0,gmanews
+3320,2011,2011-03-30,6.0522,124.9168,medium,"Kimatu village(?), T'boli, South Cotabato, Mindanao",downpour,mudslide,3,chinapost
+3332,2011,2011-04-02,6.4824,125.0439,medium,"village of Pulabato(?), Tampakan town in South Cotabato",downpour,mudslide,4,Coal Mountain
+3394,2011,2011-04-22,7.1916,126.1086,large,"Upper Lumanggang(?), KingKing(?) village, near Panganason-B(?), Pantukan, Compostela valley, Mindanao",downpour,landslide,14,sunstar
+3462,2011,2011-05-04,6.887,125.4383,medium,"Sitio Langgam(?), Barangay Coronon, Sta. Cruz, Davao (del Sur) province",downpour,mudslide,2,abc
+3461,2011,2011-05-04,6.199382401,124.8566407,small,"Kematu, T'boli",downpour,landslide,,Philippine Information Agency
+3470,2011,2011-05-07,11.0391,124.6291,small,"District 29(?), Purok Rosal(?), near Alta Vista(?), Ormoc city, Eastern Visayas",tropical_cyclone,landslide,0,gmanews
+3473,2011,2011-05-08,14.381,121.0254,small,"National Housing Authority Base 4(?), land near New Bilibid Prisons compound, Muntinlupa City",tropical_cyclone,mudslide,0,newsinfo.inquirer
+3474,2011,2011-05-08,13.3481,123.5074,small,"Polangui town, Albay province",tropical_cyclone,landslide,0,newsinfo.inquirer
+3476,2011,2011-05-08,10.1999,123.7215,medium,"Sitio Lunso(?), Barangay Bairan, City of Naga, Cebu province",tropical_cyclone,landslide,0,sunstar
+3477,2011,2011-05-08,13.3207,123.2658,medium,"Ikogan(?) subvillage, Luluasan(?) village, Balatan town, Camarines  Sur, Bicol region, Catanduanes province",tropical_cyclone,landslide,3,bworldonline
+3475,2011,2011-05-08,13.1614,123.3344,small,"Talin-talin, Libon town, Albay province",tropical_cyclone,landslide,0,newsinfo.inquirer
+3481,2011,2011-05-10,16.3273,120.5753,medium,"Kennon rd., Baguio city",tropical_cyclone,landslide,0,gulfnews.com
+3512,2011,2011-05-19,7.743877992,125.669611,medium,"Barangay Linao, San Isidro, Davao del Norte",downpour,landslide,,Philippine Information Agency
+3513,2011,2011-05-19,6.1188,124.8792,medium,"Ipil-Ipilan(?), Barangay Kematu(?), T'boli, South Cotabato, Mindanao",downpour,landslide,0,bworldonline
+3530,2011,2011-05-23,7.3521,126.1544,medium,"Maragusan, COMVAL",tropical_cyclone,landslide,0,reliefweb
+3533,2011,2011-05-24,7.6632,125.7011,medium,"Barangay Datu Balong(?), San Isidro, Davao del Norte",downpour,landslide,0,pia
+3535,2011,2011-05-25,16.3562,120.7084,small,"Itogon-Dalupirip Road, Cordillera",downpour,landslide,0,newsinfo.inquirer
+3534,2011,2011-05-25,16.7221,121.0046,small,"Banaue-Hungduan-Benguet Road , Ifugao",downpour,landslide,0,newsinfo.inquirer
+3536,2011,2011-05-25,17.2961,121.1877,medium,"Mountain Province-Cagayan Road in Tabuk City, Kalinga",downpour,landslide,0,newsinfo.inquirer
+3540,2011,2011-05-26,13.6845,124.1177,small,"between Barangays Tibang(?) and Birihay(?), San Andres town, Catanduanes",tropical_cyclone,landslide,0,philstar
+3544,2011,2011-05-27,16.6623,120.6663,medium,"Sagpat village, Kibungan, Benguet",tropical_cyclone,landslide,1,malaya
+3542,2011,2011-05-27,17.079,120.9925,small,"Halsema Highway, Mountain Province, CAR",tropical_cyclone,landslide,0,newsinfo.inquirer
+3543,2011,2011-05-27,16.3727,120.6074,small,"Kennon rd., Camp 6(Purok 6)(?), Baguio City, Cordillera",tropical_cyclone,landslide,0,newsinfo.inquirer
+3549,2011,2011-05-28,10.2165,123.7344,medium,"Naalad(Na-alad), Naga municipality, South Cebu",downpour,complex,0,newsinfo.inquirer
+3580,2011,2011-06-08,12.902,120.9867,medium,"Sitio Tibag(?), Brgy. San Agustin(?), Sablayan, Occidental Mindoro",tropical_cyclone,mudslide,0,reliefweb.int
+3583,2011,2011-06-09,14.0598,121.2986,medium,"San Pablo city, Laguna province",tropical_cyclone,landslide,0,newsinfo.inquirer
+3582,2011,2011-06-09,15.728,121.5989,medium,"Baler-Casiguran Road, Dlaned(?)/Pimpolisan(?) Section, Dekadi(Dicadi) village(?), in Baler, Aurora province",tropical_cyclone,landslide,0,newsinfo.inquirer
+3645,2011,2011-06-23,14.8333,120.2833,medium,"Mindoro West Coast Road (MWCR) and Brgy. Sta. Rita and Brgy. Kalaklan, Olongapo City",tropical_cyclone,landslide,0,abs-cbnnews
+3650,2011,2011-06-24,14.6444,121.0335,very_large,Metro Manila,tropical_cyclone,landslide,0,gulfnews.com
+3647,2011,2011-06-24,16.3694,120.6059,medium,"Baguio City (roads: Naguilian Road, Marcos Highway, and Kennon Road)",tropical_cyclone,landslide,0,sunstar
+3649,2011,2011-06-24,16.4193,120.62,medium,Major thoroughfares in Benguet,downpour,landslide,,abs-cbnnews
+3648,2011,2011-06-24,14.4315,120.4851,medium,Mariveles Municipal High School in Bataan (Central Luzon),downpour,landslide,1,philstar
+3655,2011,2011-06-26,14.6833,120.5333,medium,"Blocked the zigzag road going to Mariveles town, Balanga city, Bataan",tropical_cyclone,landslide,0,mb
+3690,2011,2011-07-01,7.0804,125.6147,medium,Davao City,downpour,landslide,0,gmanews
+3727,2011,2011-07-04,7.0653,125.6072,large,"Five villages, four municipalities and one city in Davao Oriental",downpour,landslide,31,gulfnews.com
+3725,2011,2011-07-04,7.9216,125.1666,medium,"Tongantongan, Valencia City, Bukidnon province",continuous_rain,landslide,2,MindaNews
+3726,2011,2011-07-04,7.9436,125.2441,medium,"Lumbayao villages, Valencia City, Bukidnon",continuous_rain,landslide,5,gulfnews.com
+3792,2011,2011-07-16,7.7299,125.0989,small,Quezon,rain,landslide,0,latino.foxnews
+3791,2011,2011-07-16,7.6333,125.0167,small,Kitaotao,rain,landslide,0,latino.foxnews
+3815,2011,2011-07-20,10.3622,123.8639,medium,Cebu City,rain,landslide,0,newsinfo.inquirer
+3841,2011,2011-07-25,13.7084,123.2388,medium,Toong and Binaliw,rain,landslide,0,newsinfo.inquirer
+3843,2011,2011-07-26,14.2245,122.7663,medium,Camarines Norte,downpour,landslide,5,mb
+3844,2011,2011-07-26,13.2959,123.4848,large,"Polangui town, Albay Province",downpour,landslide,3,articles.boston
+3846,2011,2011-07-27,7.9015,123.7719,medium,"Kapatagan, Lanao del Norte",downpour,landslide,0,newsinfo.inquirer
+3848,2011,2011-07-27,16.957,121.3328,medium,"Aguinaldo, Ifugao",downpour,mudslide,4,sunstar
+3845,2011,2011-07-27,7.8328,123.4299,medium,Brgy,downpour,landslide,0,pia
+3849,2011,2011-07-27,16.8256,121.1444,medium,Ifugao Philippines,rain,landslide,4,pia
+3854,2011,2011-07-28,9.2038,123.596,medium,Siquijor,downpour,landslide,0,mb
+3855,2011,2011-07-28,16.32713063,120.6601881,medium,"Sitio Bayating, Ampucao, Itogon, Benguet",tropical_cyclone,mudslide,1,SunStar Baguio
+3856,2011,2011-07-28,9.8011,124.2467,medium,Bohol,downpour,landslide,2,news24
+3864,2011,2011-07-30,13.0902,123.6273,medium,Bikol,tropical_cyclone,landslide,0,voxbikol
+3872,2011,2011-08-02,14.5902,121.168,small,Antipolo City,downpour,landslide,0,newsinfo.inquirer
+3880,2011,2011-08-04,12.8836,120.9877,large,Occidental Mindoro,rain,landslide,0,mb
+3879,2011,2011-08-04,14.8977,120.2377,medium,Subic town in Zambales,downpour,landslide,0,gmanews
+3903,2011,2011-08-09,15.9841,120.2016,medium,Asinan village,rain,landslide,0,thenews
+3915,2011,2011-08-12,6.5368,124.5618,medium,"Kinayao village, Bagumbayan town, Mindanao Sultan Kudarat province, S Philippines",rain,landslide,3,shanghaidaily
+3924,2011,2011-08-14,10.3879,123.9179,medium,"Sitio San Antonio, Barangay Bacayan",downpour,landslide,0,sunstar
+3929,2011,2011-08-16,7.5694,126.1388,medium,"Sitio Tagutong, Barangay Andap, New Bataan,Compostela Valley",mining,landslide,3,sunstar
+3930,2011,2011-08-16,7.8998,123.7741,very_large,Northern Mindanao,downpour,landslide,0,sunstar
+3936,2011,2011-08-21,10.3315,123.8789,medium,"Sito Lokana and Sitio Awihaw, Barangay Kaluasan, Cebu City (could only locate Kaluasan)",downpour,landslide,0,sunstar
+3935,2011,2011-08-21,10.38,123.9,medium,"Barangay San Jose,  Central Visayas, Cebu",downpour,landslide,0,sunstar
+3941,2011,2011-08-22,10.316,123.8804,medium,"Sitio Kanaas Singson, Barangay Guadalupe",downpour,landslide,1,sunstar
+6563,2011,2011-08-23,7.9588,123.548,medium,Tugaya village in Aurora town,tropical_cyclone,landslide,0,GMA News
+3945,2011,2011-08-25,13.6396,123.2806,medium,"Barangay Bulasa , Naga City",downpour,landslide,2,sunstar
+3949,2011,2011-08-27,16.4041,120.5956,medium,City of Baguio,tropical_cyclone,debris_flow,3,chinapost
+3953,2011,2011-08-27,10.6468,122.2416,small,"Miagao, Iloilo City",rain,landslide,0,Manila Bulletin
+3948,2011,2011-08-27,16.1509,120.4502,medium,"Barangay Rabon, San Fabian, Pangasinan",downpour,landslide,2,newsinfo.inquirer
+3954,2011,2011-08-30,14.8494,120.2913,medium,"Tabacuhan, Barangay Sta. Rita, Olongapo City",tropical_cyclone,rock_fall,2,Philippine Daily Inquirer
+3955,2011,2011-08-30,7.653,122.9479,medium,"Imelda, Zamboanga del sur",tropical_cyclone,landslide,0,sunstar
+3992,2011,2011-09-26,13.8758,124.3099,large,Bicol,downpour,landslide,0,newsinfo.inquirer
+3991,2011,2011-09-26,13.8801,124.3075,medium,"Baranguay, Pedro vera, Viga, Cantanduanes",downpour,landslide,0,newsinfo.inquirer
+3994,2011,2011-09-27,16.8694,121.1024,medium,"Umalbong, Hingyon, Ifugao",downpour,landslide,4,newsinfo.inquirer
+3999,2011,2011-10-01,15.8228,121.4923,medium,Aurora,tropical_cyclone,landslide,1,articles.cnn
+4010,2011,2011-10-12,9.6514,124.3655,medium,"Barangay mayana, Jagna, Bohol",downpour,landslide,0,Bohol Standard
+4011,2011,2011-10-12,10.2443,123.8332,medium,"Lower Kaduldolan,Talisay City",downpour,landslide,0,newsinfo.inquirer
+4012,2011,2011-10-13,10.3318,123.8866,medium,"Kalunasan, Cebu City",downpour,landslide,0,Philippine Daily Inquirer
+4017,2011,2011-10-16,9.6224,124.2986,medium,"Barangay Candanas, GARCIA-HERNANDEZ, Bohol",tropical_cyclone,landslide,0,Bohol Standard
+4018,2011,2011-10-16,9.6515,124.3656,medium,"Purok 7, Jagna, Bohol",tropical_cyclone,landslide,0,Bohol Standard
+4016,2011,2011-10-16,9.667669077,124.2731644,medium,"Barangay Abijilan, GARCIA-HERNANDEZ, Bohol",tropical_cyclone,landslide,0,Bohol Standard
+4023,2011,2011-10-21,11.7771,124.8872,medium,"Sitio Cugao, Barangay Guinsurungan, Catbalogan City, Samar",downpour,landslide,4,archives.pia
+4042,2011,2011-11-09,15.7833,121.4667,medium,"Maria, Aurora",downpour,landslide,0,cnn
+4045,2011,2011-11-15,8.5138,123.3022,medium,Mindanao Island,downpour,landslide,0,newsinfo.inquirer
+4047,2011,2011-11-16,8.5091,123.2981,medium,"Mindanao, Catanduanes",downpour,landslide,0,newsinfo.inquirer
+4046,2011,2011-11-16,14.0391,124.1621,medium,"Marambong, Pandan, Catanduranes",downpour,landslide,0,newsinfo.inquirer
+4048,2011,2011-11-16,11.5375,122.3749,medium,"Sitio Baranguay,Calizo, Balete, Aklan.",downpour,landslide,1,gmanetwork
+4050,2011,2011-11-17,9.2829,123.2449,medium,"Valencia, Negros Oriental",downpour,landslide,0,visayandailystar
+4055,2011,2011-11-22,11.785,124.8833,medium,"Guinsorongan,Catbalogan City, Samar",downpour,mudslide,1,philstar
+4098,2011,2011-12-16,7.8177,126.0499,large,Davao,downpour,landslide,5,archives.pia
+4100,2011,2011-12-17,8.4552,124.6318,large,"Cagayan de Oro, Zamboanga",tropical_cyclone,landslide,,english.cri
+4111,2011,2011-12-26,10.4524,123.2617,medium,"Sitio Ducog-ducog, San Carlos",downpour,landslide,0,sunstar
+4112,2011,2011-12-26,10.3503,125.1094,medium,Guinsaugon village in Southern Leyte,downpour,landslide,0,theaustralianeye
+4113,2011,2011-12-26,6.05,124.9167,medium,"T'boli on the Luhan River, South Cotabato",downpour,landslide,0,mindanews
+4116,2011,2011-12-27,10.37,123.97,medium,Panas,downpour,landslide,0,sunstar
+4117,2011,2011-12-27,10.717,123.511,medium,"Sitio Polopangyan, Brgy. Bug-ang, Toboso town.",downpour,landslide,0,bworldonline
+4118,2011,2011-12-27,10.597,123.478,medium,"Telim village, Calatrava town, Negros",downpour,landslide,1,bworldonline
+4115,2011,2011-12-27,10.42450171,123.9428072,medium,"Garing, Cebu",downpour,landslide,,SunStar
+4120,2011,2011-12-28,10.5979,123.478,large,"Barangay Telim,Calatrava",downpour,landslide,1,visayandailystar
+4130,2012,2012-01-05,7.192836513,125.9690316,very_large,"Sitio Diat 1 to Diat 700 in Bgy. Napnapan in Pantukan town, Compostela Valley",downpour,landslide,41,GMA News
+4132,2012,2012-01-07,12.34,122.56,medium,"Taclobo in San Fernando town, Romblon",rain,landslide,0,gmanetwork
+4137,2012,2012-01-10,10.8388,123.495,medium,"Malasibog and Paitan villages in Escalante City, Negros Occidental",rain,landslide,0,gmanetwork
+4141,2012,2012-01-13,7.817297945,126.049799,medium,"Purok 2 in Bgy. Mt. Diwata, Monkayo in Compostela Valley",downpour,landslide,0,Journal Online
+4143,2012,2012-01-14,7.6195,125.6278,medium,"Kapalong town, Davao del Norte",downpour,landslide,0,newsinfo.inquirer
+4144,2012,2012-01-14,7.257,126.1579,medium,Sitio Diat Uno  in Barangay Napnapan,downpour,landslide,0,sunstar
+4146,2012,2012-01-15,7.192857627,125.969436,medium,"Pantukan, Compostela Valley (occurred right next to the 1/5 landslide in Pantukan town)",downpour,landslide,,Business Mirror
+4150,2012,2012-01-19,10.32,123.84,medium,"sitio Puti, barangay Buhisan, Cebu City",rain,landslide,0,newsinfo.inquirer
+4177,2012,2012-01-30,11.8154,122.0943,medium,"Kalibo-Caticlan Road or Albay West Road, Barangay Habana, Nabas, Aklan",downpour,landslide,0,gov
+4192,2012,2012-02-12,13.3125,123.7465,medium,"Sogod village in Tiwi town, Bicol, Albay",continuous_rain,landslide,0,philstar
+4193,2012,2012-02-12,13.6048,123.5215,medium,"Brgy. Patitinan in Sangay, Camarines Sur",downpour,landslide,0,gmanetwork
+4197,2012,2012-02-14,10.39,123.92,medium,"Pulangbato, Cebu City",downpour,landslide,0,Republic the Philippines Mines & Geosciences Bureau
+4195,2012,2012-02-14,10.37,123.89,medium,"Barangays Busay, Cebu City",downpour,landslide,0,Republic the Philippines Mines & Geosciences Bureau
+4196,2012,2012-02-14,10.42,123.91,medium,"Binaliw, Cebu City",downpour,landslide,0,Republic the Philippines Mines & Geosciences Bureau
+4194,2012,2012-02-14,10.3968,123.9075,medium,Sitio Candarong,downpour,landslide,2,sunstar
+4201,2012,2012-02-15,8.1484,123.8296,medium,"Guimad Elementary School, Ozamiz City",downpour,landslide,0,pia
+4203,2012,2012-02-16,10.7004,124.9668,medium,"Paguite, Abuyog, Leyte",downpour,landslide,0,BusinessWorld Online
+4205,2012,2012-02-16,10.6073,124.9705,medium,"Mahaplag, Leyte",downpour,landslide,0,BusinessWorld Online
+4204,2012,2012-02-16,10.4792,124.9986,medium,"Mt. Panjongon, Maharlika Highway in Sogod",downpour,landslide,0,newsinfo.inquirer
+4207,2012,2012-02-17,16.9332,120.4786,medium,"Lacong village in Tagudin town, Ilocos Sur",downpour,landslide,1,gmanetwork
+4208,2012,2012-02-17,10.71,125.01,medium,"Tadoc, Leyte",downpour,landslide,0,sunstar
+4211,2012,2012-02-20,14.6533,121.6034,medium,"Purok 1, Real town, Quezon province",downpour,landslide,0,gmanetwork
+4212,2012,2012-02-20,13.6042,123.52,medium,"Barangay Patitinan in Sangay, Camarines Sur",downpour,landslide,0,businessmirror.com
+4280,2012,2012-03-20,11.78,124.89,medium,"Barangay 8, Catbalogan, Samar",downpour,landslide,0,abs-cbnnews
+4279,2012,2012-03-20,11.7833,124.8834,medium,"Purok 1 Hillside, Barangay 8, Catbalogan City, Samar",downpour,landslide,0,pia
+4359,2012,2012-05-13,6.3344,124.946,medium,"Tupi Town, Sitio Tucay-el",downpour,landslide,,zambotimes
+4381,2012,2012-06-02,14.5703,121.1682,medium,"Barangay San Roque, Antipolo City,",tropical_cyclone,landslide,,zambotimes
+4398,2012,2012-06-09,7.4903,125.2586,medium,"Sitio Ladian, Marilog, Davao City.",downpour,landslide,1,gmanetwork
+4414,2012,2012-06-15,17.4122,121.4166,medium,"Kalinga, Kalinga-Abra section of road",downpour,landslide,,gmanetwork
+4419,2012,2012-06-19,16.5505,120.8299,medium,"Kennon road, Benguet, Cordillera Administrative Region",downpour,landslide,,newsinfo.inquirer
+4420,2012,2012-06-19,16.9945,120.8209,medium,"Mountain Province-Ilocos Sur Road, Mountain Province",downpour,landslide,,newsinfo.inquirer
+4422,2012,2012-06-19,17.4999,121.132,medium,"Kalinga-Abra Road, Kalinga, Cordillera Administrative Region",downpour,landslide,,newsinfo.inquirer
+4421,2012,2012-06-19,17.5768,120.8896,medium,"Abra-Lalinga Road, Abra, Cordillera Administrative Region",downpour,landslide,,newsinfo.inquirer
+4479,2012,2012-08-15,7.9007,123.7741,large,"Kapatagan (Balili, Dunggoan, Taguitic and Margos)",rain,landslide,,mindanews
+4478,2012,2012-08-15,16.4185,120.6003,medium,"Honeymoon Road, Baguio City, Cordillera Administrative Region,",downpour,landslide,,abs-cbnnews
+4476,2012,2012-08-15,16.4034,120.5962,medium,Baguio City (full spatial extent),rain,landslide,4,aljazeera
+4477,2012,2012-08-15,16.3634,120.6282,medium,"Mt. Emerald, Kias, Baguio City (Tropical Storm Kai-Tak )",downpour,landslide,2,abs-cbnnews
+4526,2012,2012-08-30,8.4984,123.3032,medium,"Mindanao,",downpour,landslide,7,mb
+4537,2012,2012-09-04,10.2112,123.758,medium,"Sitio Pangilatan,  Barangay Cantao-an,naga,",downpour,landslide,2,newsinfo.inquirer
+4538,2012,2012-09-05,13.64,123.2804,medium,"Sitio Pangilatan,  Barangay Cantao-an,naga,",downpour,landslide,,newsinfo.inquirer
+4539,2012,2012-09-05,10.747,122.9672,large,"Sitio Camp 5,Talisay City, Philipines",downpour,landslide,,sunstar
+4553,2012,2012-09-14,11.7148,125.0704,large,"Hinabangan, Eastern Visayas,",downpour,landslide,,bworldonline
+4563,2012,2012-09-17,10.5906,122.1394,medium,"San Joaquin, Iloilo",downpour,landslide,,bworldonline
+4584,2012,2012-10-09,8.1469,125.137,medium,"Sitio Panamucan, Barangay San Jose, Malaybalay City, North Mindanao",rain,landslide,,mindanews
+4595,2012,2012-10-25,10.2451,123.8332,medium,Talisay City,tropical_cyclone,landslide,1,sunstar
+4597,2012,2012-10-25,14.5894,121.07,medium,"Matamis, Rosario",rain,landslide,1,philstar
+4596,2012,2012-10-25,14.5854,121.0709,medium,"Ugong, San Juan",rain,landslide,1,philstar
+4652,2012,2012-12-04,7.4649,126.1847,very_large,"Barangay Andap, New Bataan, Compostela Valley",tropical_cyclone,mudslide,430,Interaksyon
+4683,2012,2012-12-26,10.3926,124.9845,medium,"Brgy. 1 and 3 of Sogod, Barangay Kahupain, Sogod, Southern Leyte",tropical_cyclone,landslide,,gmanetwork
+4682,2012,2012-12-26,10.47892965,125.0030939,medium,"Kahupian-Sogod Road, Barangay Kahupain, Sogod, Southern Leyte",rain,landslide,,GMA News
+4686,2012,2012-12-27,13.3201,123.5841,medium,"Mount masarage, Polangui",rain,landslide,,newsinfo.inquirer
+4729,2013,2013-01-24,7.2195,125.465,medium,"Baguio, Davao City,",rain,landslide,,www.gmanetwork.com
+4737,2013,2013-01-28,7.4166,126.0011,medium,"Maco, Compostela Valley",rain,landslide,,newsinfo.inquirer.net
+4751,2013,2013-02-14,12.1012,121.3734,medium,"Semirara Island, Caluya, Antique, Western Visayas",mining,landslide,10,ioqnz.co.nz
+4754,2013,2013-02-17,7.5842,125.8331,very_large,"Mambing, New Corella, Davao Del Norte",rain,landslide,5,www.philstar.com
+4762,2013,2013-02-20,11.8006,125.3731,medium,"Barangay Del Remedio, Sulat, Eastern Samar, Eastern Visayas,",rain,landslide,,www.pia.gov.ph
+4763,2013,2013-02-22,8.4966,123.3034,medium,Mindanao,rain,landslide,4,www.philstar.com
+4765,2013,2013-02-23,7.82217276,126.1463682,medium,mining village in Mt. Diwalwal in Monkayo,rain,landslide,,Inquirer
+4766,2013,2013-02-25,6.8426,125.4137,medium,"Barangay Coronan, Santa Cruz, Davao Del Sur",rain,landslide,,www.gmanetwork.com
+4767,2013,2013-02-26,6.9898,126.3173,medium,"Mati City , Davao Oriental From Mati City To Tarragona Town",rain,landslide,,newsinfo.inquirer.net
+4882,2013,2013-05-28,8.4966,123.3034,medium,"Kabalasan, Zamboanga Sibugay",downpour,landslide,4,ph.news.yahoo.com
+4887,2013,2013-05-30,7.2549,126.1557,medium,"Mining Area, Pantukan, Compostela Valley, Purok-Pag-Asa Uno, Sitio Panganason",downpour,landslide,0,www.sunstar.com.ph
+4897,2013,2013-06-03,14.0439,120.9031,medium,"Laurel, Batangas And Alfonso, Cavite",downpour,landslide,3,www.abs-cbnnews.com
+4900,2013,2013-06-05,7.7344,125.0969,medium,"National Highway At Sitio Kipolot, Barangay Palacapao, Quezon, Bukidnon",rain,landslide,0,www.gmanetwork.com
+4915,2013,2013-06-12,15.8716,120.5739,medium,"Sitio Maligatong, Barangay Magwawa, Sto. Tomas Town, Davao Del Norte Province",downpour,landslide,1,www.tempo.com.ph
+5140,2013,2013-07-19,6.092,125.3956,medium,"Sitio Klalang, Barangay Kihan, Malapatan, Sarangani, Mindanao",rain,debris_flow,0,www.mindanews.com
+5143,2013,2013-07-20,10.3286,123.8896,medium,"Sitio Oprra, Kalunasan, Cebu City",downpour,landslide,0,www.sunstar.com.ph
+5144,2013,2013-07-20,10.313,123.8946,medium,"Sitio Lokana, Kalunasan, Cebu City (Midpoint)",downpour,landslide,0,www.sunstar.com.ph
+5154,2013,2013-07-21,10.335,123.8725,medium,"Sapangdaku, Cebu City",rain,landslide,0,www.abs-cbnnews.com
+5153,2013,2013-07-21,10.329,123.888,medium,"Pamutan, Cebu City",rain,landslide,0,www.abs-cbnnews.com
+5152,2013,2013-07-21,10.2976,123.8654,medium,"Buhisan, Cebu City",rain,landslide,0,www.abs-cbnnews.com
+5220,2013,2013-07-28,10.3351,123.8799,medium,"Sitio Lokana, Lower Kalunasan Cebu City",continuous_rain,landslide,0,www.sunstar.com.ph
+5230,2013,2013-07-28,10.3504,123.8815,medium,"Awihao, Kalunasan, Cebu City",continuous_rain,landslide,0,www.sunstar.com.ph
+5231,2013,2013-07-28,10.3419,123.8842,medium,"Unit I, Kalunasan Cebu City",continuous_rain,landslide,0,www.sunstar.com.ph
+5236,2013,2013-07-29,6.4564,124.8763,medium,Koronadal City,downpour,landslide,,www.mindanews.com
+5232,2013,2013-07-29,10.8167,122.4167,medium,"Barangay Dao In The Hinterlands Of Alimodian, In Iloilo",continuous_rain,landslide,0,newsinfo.inquirer.net
+5255,2013,2013-08-03,7.1675,121.935,medium,"Sitio Cumati, Barangay Limpapa, Zamboanga City",continuous_rain,landslide,2,www.sunstar.com.ph
+5256,2013,2013-08-03,10.3494,123.9334,medium,"Casuntingan, Mandaue City",downpour,landslide,,newsinfo.inquirer.net
+5260,2013,2013-08-04,10.2833,123.8667,small,"Sitio Caulong, Barangay Toong",downpour,landslide,,newsinfo.inquirer.net
+5262,2013,2013-08-04,7.2075,122.2299,medium,"Sitio Gasang, Barangay Curuan",downpour,landslide,0,www.abs-cbnnews.com
+5261,2013,2013-08-04,6.9452,122.1066,medium,"Divisoria, Zamboanga City",downpour,landslide,0,www.abs-cbnnews.com
+5286,2013,2013-08-05,7.9756,122.3698,medium,"Gutalac, Zamboanga Del Norte",continuous_rain,landslide,,www.sunstar.com.ph
+5295,2013,2013-08-08,10.3494,123.9334,medium,"Casuntingan, Mandaue City",downpour,landslide,0,newsinfo.inquirer.net
+5313,2013,2013-08-12,16.3597,120.5634,small,"Tuba, Benguet",tropical_cyclone,landslide,1,manilastandardtoday.com
+5315,2013,2013-08-12,10.43,123.9115,medium,"The Boundary Of Barangay Agsungot And Binaliw, Cebu City",rain,landslide,,newsinfo.inquirer.net
+5314,2013,2013-08-12,16.2852,120.5811,medium,"Kennon Road, Benguet",tropical_cyclone,landslide,1,news.pia.gov.ph
+5325,2013,2013-08-14,10.2669,123.8317,medium,"Sitio Tangub, Lagtang, Talisay City",construction,landslide,,newsinfo.inquirer.net
+5352,2013,2013-08-18,17.5753,120.89,medium,Kalinga Road In The Municipality Of Licuan-Baay,downpour,landslide,,www.abs-cbnnews.com
+5372,2013,2013-08-19,16.7667,120.7617,medium,"K0339 + 400 Malikliko In Ampusongan, Bakun",tropical_cyclone,landslide,,news.pia.gov.ph
+5370,2013,2013-08-19,16.4244,120.678,medium,K0271 + 800 In Guesset Section Along Benguet – Nueva Vizcaya Road,tropical_cyclone,landslide,,news.pia.gov.ph
+5368,2013,2013-08-19,16.8937,120.7783,medium,"K0347 + 300 In Busan Section In Colalo, Mankayan",tropical_cyclone,landslide,,news.pia.gov.ph
+5373,2013,2013-08-19,16.6066,120.6202,medium,K0284+500 Gawa Section In Kapangan,tropical_cyclone,landslide,,news.pia.gov.ph
+5369,2013,2013-08-19,16.4244,120.678,medium,Benguet-Nueva Vizcaya Road Along K0271 + 800 In Guesset Section,tropical_cyclone,landslide,,news.pia.gov.ph
+5366,2013,2013-08-19,16.7437,120.8269,medium,Sections In K351 + 000 To K352 + 300 And K0345 + 500 Amlimay Section In Buguias,downpour,landslide,,news.pia.gov.ph
+5375,2013,2013-08-19,16.7259,120.665,medium,K030 + 850 Saddle In Kibungan,tropical_cyclone,landslide,,news.pia.gov.ph
+5374,2013,2013-08-19,16.7667,120.7617,medium,"K0348 + 900 Mabuhay And K0349 + 600 Gakian Sections In Gambang, Bakun",tropical_cyclone,landslide,,news.pia.gov.ph
+5376,2013,2013-08-19,16.6052,120.6311,medium,Acop-Kapangan-Kibungan-Bakun Road Particularly K0287 + 200 Taba-Ao Sections In Kapangan,tropical_cyclone,landslide,,news.pia.gov.ph
+5367,2013,2013-08-19,16.4474,120.6191,medium,Shilan – Beckel Road Particularly K0262 + 000 Section,unknown,landslide,,news.pia.gov.ph
+5371,2013,2013-08-19,16.7667,120.7617,medium,"Sections K0348 + 700 And K0348 + 900 In Gakian, Bakun",tropical_cyclone,landslide,,news.pia.gov.ph
+5407,2013,2013-08-27,9.2087,125.5901,medium,"Tagmamarkay Village, Tubay Town, Agusan Del Norte Province",continuous_rain,landslide,1,www.philstar.com
+5417,2013,2013-08-29,7.704271157,126.1419759,medium,"Ngan Village, Compostela Valley Province",continuous_rain,landslide,1,Philippine Star
+5499,2013,2013-09-11,14.7333,121.6,medium,"Batangan, General Nakar, Quezon, Calabarzon",downpour,landslide,1,www.tempo.com.ph
+5549,2013,2013-09-22,14.8851,120.2329,large,"Zambales, Central Luzon",tropical_cyclone,landslide,28,newsinfo.inquirer.net
+5558,2013,2013-09-27,13.8217,120.9839,medium,"Inicbulan In Bauan, Batangas, Calabarzon",continuous_rain,landslide,1,newsinfo.inquirer.net
+5578,2013,2013-10-05,9.3591,122.8211,medium,"Villareal, Bayawan City, Negros Oriental, Central Visayas",downpour,landslide,0,www.interaksyon.com
+5581,2013,2013-10-05,10.5641,123.2547,medium,"Salvador Benedicto Town, Negros Occidental",rain,landslide,0,www.visayandailystar.com
+5574,2013,2013-10-05,9.2774,122.8787,medium,"The National Highway, Alangilan, Santa Catalina, Central Visayas",downpour,landslide,0,www.interaksyon.com
+5579,2013,2013-10-05,9.3881,122.7181,medium,"Pagatban, Bayawan City, Negros Oriental, Central Visayas",downpour,landslide,0,www.interaksyon.com
+5586,2013,2013-10-07,9.7534,122.4786,large,"Barangay Dungga And Near Maricalum Proper, Sipalay City, Western Visayas",downpour,landslide,0,www.sunstar.com.ph
+5585,2013,2013-10-07,10.715,122.2342,medium,"Barangay Pasong, Igbaras, Iloilo, Western Visayas",downpour,landslide,0,www.abs-cbnnews.com
+5587,2013,2013-10-07,9.573,122.5833,large,"Hinoba-An, Western Visayas",downpour,landslide,0,www.sunstar.com.ph
+5588,2013,2013-10-08,7.4943,122.3435,medium,"Upper Tungawan, Tungawan, Zamboanga Peninsula",downpour,landslide,0,www.sunstar.com.ph
+5594,2013,2013-10-08,7.6804,122.1511,medium,"Siocon, Zamboanga Del Norte",mining,landslide,0,www.mindanaoexaminer.com
+5596,2013,2013-10-09,6.9615,122.0727,medium,"Upper Pasonanca, Zamboanga City",construction,landslide,,www.bworldonline.com
+5600,2013,2013-10-12,15.1718,120.7653,medium,Arayat In Pampanga,tropical_cyclone,landslide,1,www.solarnews.ph
+5601,2013,2013-10-12,16.0774,121.7692,large,Aurora,tropical_cyclone,mudslide,10,www.solarnews.ph
+5605,2013,2013-10-15,9.85,124.1436,very_large,Bohol,earthquake,landslide,5,www.abs-cbnnews.com
+5612,2013,2013-10-21,6.503,124.7817,large,"Tantangan, South Cotabato",downpour,landslide,0,www.interaksyon.com
+5627,2013,2013-11-08,11.03424851,124.8442658,very_large,Leyte,tropical_cyclone,landslide,,Philippine Inquirer
+5658,2013,2013-11-22,6.9894,122.1187,medium,"Pasobolong Rd, Salaan, Lungsod Ng Zamboanga",rain,landslide,0,www.sunstar.com.ph
+5687,2013,2013-12-11,16.0309,121.9912,medium,"San Ildefonso, Casiguran, Aurora",downpour,landslide,4,newsinfo.inquirer.net
+5722,2013,2013-12-24,10.2825,125.5768,medium,Wellex Mining Site In Tubajon Town,downpour,landslide,1,www.philstar.com
+5717,2013,2013-12-24,10.0747,125.5672,medium,"Purok 4, Barangay Navarro, In Basilisa, Dinagat Province",downpour,landslide,1,www.philstar.com
+5758,2014,2014-01-10,8.9458,125.5319,medium,Jose Rosales Ave Butuan City,tropical_cyclone,landslide,0,ABS CBN News.com
+5763,2014,2014-01-11,11.5515,125.0725,medium,Pan - Philippine Hwy Pinabacdao,tropical_cyclone,landslide,0,Interaksyon
+5759,2014,2014-01-11,7.794,126.1632,medium,Pili-an-Kandalid Rd Monkayo,tropical_cyclone,landslide,5,KazInform
+5764,2014,2014-01-11,14.923,121.0246,medium,Pundicion St Angat,tropical_cyclone,landslide,0,InterAksyon
+5762,2014,2014-01-11,7.5833,125.8333,medium,Panas Rd New Corella,tropical_cyclone,landslide,0,Panahon Ngayon
+5760,2014,2014-01-11,7.0449,126.4497,large,Davao Oriental Tarragona,tropical_cyclone,landslide,18,Inquirer.net
+5761,2014,2014-01-11,7.902,123.7746,medium,Kapatagan,tropical_cyclone,landslide,0,Panahon Ngayon
+5766,2014,2014-01-12,8.4987,123.304,large,Katipunan,tropical_cyclone,landslide,23,Inquirer.net
+5767,2014,2014-01-12,7.3667,125.85,medium,Maco,tropical_cyclone,landslide,0,Inquirer.net
+5768,2014,2014-01-12,7.6,125.9667,medium,L -C Arabejo Ave Nabunturan,tropical_cyclone,landslide,0,Inquirer.net
+5776,2014,2014-01-13,8.3886,123.1689,large,Regional Highway Dipolog-Sindangan Jose Dalman,tropical_cyclone,landslide,1,Rappler
+5775,2014,2014-01-13,7.8383,123.2967,large,Pan - Philippine Hwy Tigbao,tropical_cyclone,landslide,2,Rappler
+5773,2014,2014-01-13,10.0692,125.6036,large,Dinagat - Loreto Rd Basilisa,tropical_cyclone,landslide,0,ABS CBN News.com
+5772,2014,2014-01-13,10.2143,125.5872,large,Road-1 Cagdianao,tropical_cyclone,landslide,6,ABS CBN News.com
+5774,2014,2014-01-13,8.6251,125.9211,large,Pan - Philippine Hwy Prosperidad,tropical_cyclone,landslide,1,Rappler
+5778,2014,2014-01-14,10.3863054,124.980934,medium,"Mangkaw St, Sogod",tropical_cyclone,landslide,0,Philippine Information Agency
+5794,2014,2014-01-17,8.4406,124.7212,medium,Malasag Rd Cagayan de Oro,tropical_cyclone,landslide,0,Sun Star Cagayan de Oro
+5795,2014,2014-01-17,8.5367,124.7997,medium,"Sta. Ana Tagoloan Barangay Hall Misamis Oriental - Bukidnon - Agusan Rd, Tagoloan",tropical_cyclone,landslide,0,Sun Star Cagayan de Oro
+5801,2014,2014-01-19,9.2424,125.9825,medium,"Lanuza, Lanuza Town",tropical_cyclone,riverbank_collapse,0,The Regional Newspaper Mindanao Examiner
+5802,2014,2014-01-20,10.6235,123.8937,medium,Cebu,tropical_cyclone,landslide,0,Sun Star Cebu
+5816,2014,2014-01-23,18.5875,120.8221,unknown,Pan-Philippine Hwy Pagudpud,downpour,landslide,0,ABS CBN News.com
+5965,2014,2014-03-19,7.718,126.0436,unknown,"Monkayo, Mt Diwata",downpour,landslide,0,Tempo
+9399,2014,2014-04-09,7.0562,125.6022,small,"Purok 2, Quinones Compound, Barangay 74-A (Matina Crossing)",downpour,mudslide,0,The Mindanao Daily Mirror
+6033,2014,2014-05-19,7.9978,122.8157,small,"Godod, Zamboanga del Norte",rain,landslide,1,Inter Aksyon
+6061,2014,2014-06-17,7.253,125.3015,small,"Arakan, Cotabato Province",downpour,landslide,0,GMA News
+6117,2014,2014-06-30,6.4737,125.0676,medium,Tampakan,continuous_rain,landslide,0,Minda News
+6129,2014,2014-07-08,11.5735,122.1001,small,Sebaste,tropical_cyclone,landslide,0,GMA News
+6176,2014,2014-07-23,14.7559,121.2024,small,Rodriguez,rain,landslide,2,Inquirer
+6180,2014,2014-07-26,8.6068,124.8964,medium,"Claveria, Misamis Oriental",downpour,landslide,0,GMA News
+6182,2014,2014-07-27,12.0138,124.8172,medium,Gandara,rain,landslide,0,GMA News
+6413,2014,2014-08-27,7.9035,125.3449,medium,"Purok 5 in Nakabuklad, San Fernando in Bukidnon",rain,landslide,1,GMA Network
+6357,2014,2014-08-30,7.0859,124.1745,medium,Barangay Blensong in North Upi town,downpour,landslide,1,philSTAR
+6347,2014,2014-09-01,7.7211,125.1335,medium,"Sitio Calot, Santa Felomina, Quezon, Bukidnon",rain,landslide,2,Relief Web
+6343,2014,2014-09-07,7.1733,124.2185,small,"Sitio Mintex, Brgy. Tamontaka, Datu Odin Sinsuat, Maguindanao",rain,landslide,0,GMA News
+6344,2014,2014-09-09,13.3124,122.0557,medium,Barangay Buangan,downpour,rock_fall,1,GMA News
+6332,2014,2014-09-14,11.8895,119.939,medium,"Culion, Palawan",tropical_cyclone,landslide,0,GMA News
+6314,2014,2014-09-17,10.3026,123.9067,small,"Sitio Cantipla, Barangay Tabunan",tropical_cyclone,landslide,0,Freeman
+6313,2014,2014-09-17,10.2754,123.8252,medium,Manipis,tropical_cyclone,landslide,0,GMA Network
+6312,2014,2014-09-17,10.4203,123.8418,medium,transcentral hiway,tropical_cyclone,rock_fall,0,GMA Network
+6259,2014,2014-09-22,9.5192,123.0845,unknown,Sitio Pandaitan in Barangay Sta. Cruz Nuevo,unknown,landslide,2,GMA News
+6262,2014,2014-09-23,7.6438,125.0284,medium,Sitio Gupaco in Barangay Sinuda,downpour,landslide,5,GMA News
+6217,2014,2014-10-06,10.2714,123.8476,small,Fountainhead Bakeshop’s fence,continuous_rain,landslide,0,The Freeman
+6218,2014,2014-10-06,10.3479,123.881,small,"sitio Lahera, Barangay Kalunasan",continuous_rain,landslide,0,The Freeman
+6266,2014,2014-10-18,13.9176,122.1009,small,Gumaca,downpour,landslide,0,GMA News
+6275,2014,2014-10-19,10.2585,123.8196,small,"Sitio Caduldulan, Barangay Lawaan 3",unknown,rock_fall,0,Sun-Star
+6333,2014,2014-11-14,16.8431,121.1138,medium,Luzon,tropical_cyclone,landslide,0,GMA News
+6424,2014,2014-12-06,11.7521,125.4568,small,Barangay Libas in San Julian town,tropical_cyclone,debris_flow,0,GMA News
+6435,2014,2014-12-08,13.5107,123.0319,small,Sta. Rosa del Sur,tropical_cyclone,rock_fall,0,Philippine Daily Inquirer
+6443,2014,2014-12-09,13.0536,121.4036,medium,Socorro town in Oriental Mindoro,rain,landslide,1,GMA News
+6602,2014,2014-12-28,7.8471,126.0509,medium,Sitio Bosquit in Barangay  San Jose,tropical_cyclone,landslide,0,Inquirer
+6613,2014,2014-12-29,7.6805,125.2236,medium,Mindanao,tropical_cyclone,landslide,3,Interaksyon
+6611,2014,2014-12-29,10.4775,123.763,medium,"Trans-Central Highway in Balamban, Cebu",tropical_cyclone,landslide,0,GMA News
+6612,2014,2014-12-30,11.7841,124.8761,medium,Brgy. Mercedes,tropical_cyclone,landslide,22,Interaksyon
+6614,2014,2014-12-30,10.4039,124.9795,medium,"Barangay Kulisingan, Sugod, Southern Leyte",tropical_cyclone,landslide,0,Rappler
+6610,2014,2014-12-30,11.1088,125.0183,medium,boundary of Barangays Cabuynan and Sto. Nino in the town of Tanauan,tropical_cyclone,landslide,5,GMA News
+6620,2015,2015-01-03,11.1302,125.2603,medium,Seniang,tropical_cyclone,landslide,0,Interaksyon
+6657,2015,2015-01-09,9.234,126.1696,medium,"Balibadon, Surigao del Sur",continuous_rain,landslide,0,Rappler
+6720,2015,2015-01-18,13.0755,123.9105,large,"Inang Maharang, Nagotgot, Manito, Albay",tropical_cyclone,debris_flow,0,Inquirer
+6724,2015,2015-01-19,13.8383,124.2714,medium,Barangay Sagrada in Viga town,tropical_cyclone,landslide,0,InterAksyon
+6739,2015,2015-02-02,8.4814,123.2198,medium,"Sitio Sapa-ibo, Panampalay, Roxas, Zamboanga del Norte",downpour,landslide,2,Sun Star
+7097,2015,2015-05-04,13.2493,121.2028,small,"Naujan, Oriental Mindoro",unknown,landslide,2,ABS-CBN
+7069,2015,2015-06-23,6.3444,124.941,medium,"Lunen, Tupi",downpour,landslide,0,Daily Sabah
+7068,2015,2015-06-25,6.3314,124.9485,medium,"Bunao, Tupi",downpour,landslide,3,Minda News
+7070,2015,2015-06-30,7.0611,121.9325,small,Barangay Patalong,downpour,landslide,0,Philstar
+7071,2015,2015-07-01,6.9264,122.0239,medium,Barangay Calarian,downpour,landslide,0,Inquirer.net
+7074,2015,2015-07-04,9.6811,118.5489,small,Km 35 and 37 at Montible-Napsan Road in Puerto Princesa City,tropical_cyclone,landslide,0,GMA News
+7073,2015,2015-07-04,16.976,120.9076,small,Baguio-Bontoc road (Halsema Highway) particularly along the Aw-awigan section in Sabangan town,tropical_cyclone,landslide,0,Philstar
+7072,2015,2015-07-04,16.2867,120.5842,medium,"Kennon Road, Baguio City",tropical_cyclone,landslide,0,Philstar
+7191,2015,2015-07-12,16.3603,120.6757,small,Itogon,continuous_rain,landslide,1,Philstar
+7190,2015,2015-07-13,16.2882,120.5875,medium,Kennon Rd Wabac,continuous_rain,landslide,2,Philstar
+7242,2015,2015-07-15,17.487,120.4359,small,"Santa, Ilocos Sur",continuous_rain,landslide,0,GMA News
+7324,2015,2015-07-17,12.1009,121.3712,medium,Semirara mine,mining,landslide,9,Panay News
+7243,2015,2015-07-17,11.6064,121.6896,medium,Panian mine site on Semirara Island in the Antique district,monsoon,landslide,5,UPI
+7241,2015,2015-07-19,16.3602,120.4935,small,"Marcos Highway along Sitio Poyopoy, Taloy Sur, Tuba, Benguet",continuous_rain,landslide,0,CNN
+7239,2015,2015-07-19,16.2814,119.887,small,"Catungi in Bolinao, Pangasinan",monsoon,landslide,1,Inquirer.net
+7587,2015,2015-08-05,7.0225,125.2242,medium,national highway leading to Lake Agco,continuous_rain,landslide,0,Inquirer Mindanao
+7599,2015,2015-08-06,16.3533,120.6763,medium,"mining site in Itogon, Benguet",unknown,landslide,2,ABS-CBN
+7597,2015,2015-08-07,7.8675,123.3647,small,roadside going to Lison Valley,tropical_cyclone,landslide,0,CNN
+7686,2015,2015-08-13,17.1686,121.048,medium,Bontoc-Kalinga Road in Sadanga,downpour,landslide,0,CNN
+7339,2015,2015-08-16,10.3607,123.8842,small,Busay Elementary School,rain,landslide,0,Sun Star
+7338,2015,2015-08-17,7.6483,125.6118,medium,"Talaingod town, Davao del Norte",downpour,landslide,0,Inquirer
+7722,2015,2015-08-21,16.5132,120.8246,medium,"Bila, Bokod",continuous_rain,landslide,0,Rappler
+7719,2015,2015-08-21,16.3668,120.6087,medium,"Kennon Road, Benguet",tropical_cyclone,rock_fall,0,Rappler
+7721,2015,2015-08-21,16.3798,120.6852,medium,"Goldfield Section at Poblacion, Itogon",continuous_rain,landslide,0,Rappler
+7720,2015,2015-08-21,16.4187,120.6868,medium,Guisset in Itogon,continuous_rain,landslide,0,Rappler
+7725,2015,2015-08-21,16.9379,120.9263,medium,"Sitio Tala, Barangay Namatec in Sabangan town",tropical_cyclone,landslide,1,Philippine Star
+7705,2015,2015-08-21,16.7515,120.7678,medium,"Gambang, Bakun, Benguet",tropical_cyclone,landslide,2,Rappler
+7908,2015,2015-08-22,16.8495,120.7996,large,Mankayan,unknown,landslide,16,Interaksyon
+7724,2015,2015-08-22,16.8668,120.7834,medium,"Taneg, Mankayan",tropical_cyclone,mudslide,13,Hindu
+8747,2015,2015-10-19,16.8237,120.687,medium,"Bakun, Benguet, Philippines",tropical_cyclone,landslide,1,GMA News Online
+8865,2015,2015-10-22,7.7364,123.0608,medium,"Basalem, Buug, Zamboanga Sibuga",downpour,landslide,0,PressReader.com
+9066,2015,2015-12-16,14.7171,121.6171,medium,"the national highway in Barangay Tongohin, Infante, Quezon",rain,mudslide,1,Interaksyon
+9094,2015,2015-12-18,12.1512,123.6452,medium,Bicol,continuous_rain,landslide,3,News VideoNews
+9075,2015,2015-12-18,13.9716,121.9162,medium,"Quezon, Philippines",rain,landslide,4,Inquirer.net
+9078,2015,2015-12-19,14.0995,121.0985,medium,Tanauna,tropical_cyclone,landslide,0,Inquirer.net
+9343,2016,2016-03-03,14.2282,121.6979,unknown,Mauban,flooding,landslide,0,GMA News Online
+9344,2016,2016-03-03,13.9791,121.8982,small,Mimaropa,flooding,landslide,0,GMA News Online
+9371,2016,2016-03-10,14.6115,121.1601,small,"Barangay Sta. Cruz, Antipolo City",construction,landslide,3,GMA News Online
+9427,2016,2016-04-22,8.504,126.1736,small,"Tambis, Barobo, Surigao del Sur, Philippines",rain,landslide,3,Manila Bulliten
+7673,2016,2016-05-04,17.0821,120.9695,medium,Bontoc Tunnel,unknown,landslide,0,All Pinoy News
+9182,2016,2016-06-07,17.0898,120.9527,medium,"Bontnoc-Baguio Road in Bontoc, Mountain Province, Philippines",downpour,rock_fall,0,GMA Network
+9091,2016,2016-06-14,16.4047,120.5988,small,"University of the Philippines- Baguio Dormitory, Baguio, Benguet, Philippines",construction,complex,1,Manila Times
+9095,2016,2016-06-15,12.9541,123.544,medium,"Donsol, Sorsogon, Philippines",unknown,mudslide,1,News Philippines
+8004,2016,2016-06-22,9.8182,124.4238,medium,"Barangay, Cadapdapan, Candijay, Bohol, Phillippines",downpour,translational_slide,0,Inquirer.net
+7939,2016,2016-06-28,6.938,122.0088,small,"Sitio Corote,  village of Malagutay, seven kilometers west of the Zamboanga city, Philippines",downpour,landslide,0,Sun Star Zamboanga
+8885,2016,2016-07-08,16.9603,120.9108,medium,"Bontoc- Baguio road, Mountain Province, Philippines",monsoon,rock_fall,0,GMA (Greater Manila Area) News
+8894,2016,2016-07-09,14.8489,120.2652,unknown,"Skipper Beach, Barangay Barretto, Olongapo, Philippines",monsoon,landslide,0,Rappler
+8895,2016,2016-07-09,14.8271,120.2685,small,"Olongapo Public Cemetery, Olongapo, Philippines",monsoon,landslide,0,Rappler
+9050,2016,2016-07-16,17.0224,121.8319,small,"Naguilian, Isabela, Philippines",unknown,riverbank_collapse,2,press reader
+9271,2016,2016-07-30,10.7886,122.5363,medium,"Barangay Mali-ao, Leon, Iloilo, Philippines",downpour,landslide,0,ABS CBN
+9297,2016,2016-08-01,10.2813,123.8257,small,"Barangay  Manipis, Talisay City, Southern Cebu, Philippines",rain,rock_fall,0,Inquirer.net
+9494,2016,2016-08-16,16.6319,120.8333,medium,Gurel – Bokod – Kabayan – Buguias – Abatan Road,rain,debris_flow,0,Northbound Philippines
+9485,2016,2016-08-16,16.9897,120.7538,medium,"Cervantes-Aluling-Bontoc (Rd K0388+100), Aluling, Cervantes",monsoon,landslide,0,Philippine Information Agency
+9495,2016,2016-08-16,16.345,120.6154,medium,Kennon Road at Camp 5,rain,rock_fall,0,Northbound Philippines
+9484,2016,2016-08-16,16.9761,120.5281,medium,Tagudin -Cervantes road in Barangay Urzadan,monsoon,landslide,0,Philippine Information Agency
+9530,2016,2016-10-01,14.8435,120.2683,medium,Barrio Barretto,rain,landslide,0,Manila Bulletin
+9625,2016,2016-10-02,7.8354,125.3915,medium,Brgy. Namnam in San Fernando,downpour,landslide,0,Reliefweb
+9546,2016,2016-10-04,6.2793,124.7126,medium,Barangay Talisay,rain,landslide,0,ABS CBN
+9545,2016,2016-10-04,6.2245,124.7128,medium,"Sitio Segundo, Barangay Poblacion in Lake Sebu",rain,landslide,0,ABS CBN
+9567,2016,2016-10-07,10.3178,123.7808,medium,"Manipis, Talisay City",downpour,rock_fall,0,Cebu Daily News
+9621,2016,2016-10-10,16.419,120.5832,medium,Guisad Surong,monsoon,landslide,0,Philippine Star
+9582,2016,2016-10-11,7.6167,125.0573,unknown,Rawari section of the Quezon-Kitaotao boundary,unknown,landslide,0,ABS CBN
+9622,2016,2016-10-11,16.3105,120.6158,medium,Kennon Road,monsoon,other,0,Philippine Star
+9566,2016,2016-10-11,20.3852,121.9206,medium,"Ivana, Batanes",downpour,other,0,Ang Dyaryo ng Masa
+9616,2016,2016-10-15,13.4952,123.6166,medium,Maynonong,tropical_cyclone,landslide,0,Rappler
+9615,2016,2016-10-15,14.4544,121.1982,medium,"Ithan, Binangonan",tropical_cyclone,landslide,3,Inquirer
+9624,2016,2016-10-15,17.3064,121.1548,medium,Barangay Mallango,tropical_cyclone,rock_fall,0,Eagle News
+9635,2016,2016-10-15,13.7836,124.391,medium,Gigmoto,tropical_cyclone,landslide,0,Philippine Inquirer
+9634,2016,2016-10-15,13.5983,124.1003,medium,Bicol,tropical_cyclone,landslide,0,Philippine Inquirer
+9637,2016,2016-10-16,17.4038,121.1891,medium,Abra-Kalinga Road at Barangay Pantikian,rain,landslide,0,GMA News
+9627,2016,2016-10-16,16.8052,120.8222,medium,Buguias to Abatan Road at the Tuking Section,tropical_cyclone,debris_flow,0,Baguio Herald Express
+9626,2016,2016-10-16,16.9433,120.9099,medium,Sabangan and Kalasipan sections of the Halsema Highway,tropical_cyclone,landslide,0,Baguio Herald Express
+9636,2016,2016-10-16,16.7132,120.9868,medium,Kiangan-Tinoc Road,rain,landslide,0,GMA News
+9628,2016,2016-10-16,16.3103,120.6153,medium,Kennon Road,tropical_cyclone,rock_fall,0,Baguio Herald Express
+9629,2016,2016-10-16,16.9959,121.3014,medium,Banaue Mayoyao Alfonso Lista Isabela Boundary [Road],rain,landslide,0,Baguio Herald Express
+9623,2016,2016-10-17,13.7442,123.5378,medium,Lagonoy,tropical_cyclone,landslide,0,GMA News
+9654,2016,2016-10-19,16.4512,120.5733,medium,"Longlong, La Trinidad",tropical_cyclone,landslide,2,Newsday
+9658,2016,2016-10-20,17.5291,121.3267,medium,Balbalan-Pinukpuk Road K0490+950,tropical_cyclone,landslide,0,Philippine Information Agency
+9659,2016,2016-10-20,16.7693,120.8036,medium,"Baguio-Bontoc Road, K0390+100",tropical_cyclone,landslide,0,Philippine Information Agency
+9655,2016,2016-10-20,16.8358,121.0017,medium,"Hungduan, Ifugao",tropical_cyclone,landslide,2,Telegraph
+9668,2016,2016-10-20,15.954,120.9766,medium,Carranglan,tropical_cyclone,landslide,0,Philippine Inquirer
+9657,2016,2016-10-20,16.7133,120.9878,medium,"Kiangan-Tinoc-Buguias Bdry. Road, K0341+700",tropical_cyclone,landslide,0,Philippine Information Agency
+9669,2016,2016-10-20,16.5857,120.4201,medium,Naguilian-Bagulin Road,tropical_cyclone,landslide,0,Inquirer
+9667,2016,2016-10-20,16.7999,120.8211,medium,Buguias town,tropical_cyclone,landslide,1,Philippine Inquirer
+9666,2016,2016-10-20,16.6962,120.6583,medium,"Sablang, Kibungan",tropical_cyclone,landslide,3,GMA News
+9656,2016,2016-10-20,16.292,120.5941,medium,Kennon Road,tropical_cyclone,landslide,0,Philippine Information Agency
