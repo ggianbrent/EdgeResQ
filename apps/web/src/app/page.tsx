@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import PhoneToConsoleFlow from "@/components/PhoneToConsoleFlow";
 import HeroSection from "@/components/HeroSection";
 import ProblemSection from "@/components/ProblemSection";
 import WhySection from "@/components/WhySection";
@@ -12,6 +13,7 @@ export default function Home() {
   return (
     <main className="relative">
       <Navbar />
+      <PhoneToConsoleFlow />
       <HeroSection />
       <ProblemSection />
       <WhySection />

@@ -87,6 +87,9 @@ export default function MetricsGrid() {
           {metrics.map((metric) => {
             const Icon = metric.icon;
             const isEmerald = metric.accent === "emerald";
+            const accentLineClass = isEmerald
+              ? "bg-gradient-to-r from-transparent via-resibo-emerald/30 to-transparent"
+              : "bg-gradient-to-r from-transparent via-resibo-blue/30 to-transparent";
 
             return (
               <motion.div
@@ -106,9 +109,7 @@ export default function MetricsGrid() {
 
                 {/* Accent top border */}
                 <div
-                  className={`absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-${
-                    isEmerald ? "resibo-emerald" : "resibo-blue"
-                  }/30 to-transparent`}
+                  className={`absolute top-0 left-6 right-6 h-px ${accentLineClass}`}
                 />
 
                 {/* Icon + Label */}
