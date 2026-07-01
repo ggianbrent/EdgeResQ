@@ -5,9 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Flow", href: "#phone-console" },
+  { label: "Simulator", href: "#phone-console" },
   { label: "Problem", href: "#problem" },
-  { label: "Simulator", href: "#sandbox" },
   { label: "Metrics", href: "#metrics" },
 ];
 

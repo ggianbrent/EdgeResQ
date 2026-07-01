@@ -29,7 +29,7 @@ export default function Footer() {
             <a href="#how" className="hover:text-text-secondary transition-colors">
               How
             </a>
-            <a href="#sandbox" className="hover:text-text-secondary transition-colors">
+            <a href="#phone-console" className="hover:text-text-secondary transition-colors">
               Simulator
             </a>
             <a href="#metrics" className="hover:text-text-secondary transition-colors">
