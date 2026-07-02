@@ -58,7 +58,11 @@ EdgeResQ/
 └── README.md
 ```
 
-## Planned modules
+```
+This project is planned and developed during Sparkfest 2026: GDG PUP Hackathon
+```
+
+## Modules
 
 ### `apps/mobile/`
 Android client for the citizen intake flow, offline queueing, and fallback messaging.
