@@ -24,14 +24,16 @@ EdgeResQ is organized around a software-first disaster response flow:
 
 ```text
 EdgeResQ/
-├── apps/
-│   ├── mobile/
-│   └── web/
+├── .github/
 ├── backend/
-├── packages/
 ├── docs/
 ├── infra/
-├── .github/
+├── packages/
+├── web/
+├── .gitignore
+├── bun.lock
+├── CONTRIBUTING.md
+├── package.json
 └── README.md
 ```
 
