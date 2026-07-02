@@ -5,7 +5,37 @@ import { db } from '../services/firebase.ts';
 import { getDatasetPreset } from '../utils/disasterDataset.ts';
 
 export const incidentRouter = new Hono();
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const ai = process.env.GEMINI_API_KEY
+  ? new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY })
+  : null;
+
+const supportedStatuses = new Set(['pending', 'verified', 'review', 'rejected', 'dispatched']);
+
+const generateAssessment = async (
+  category: string,
+  severity: string,
+  isVerified: boolean
+) => {
+  const fallbackAssessment = `${severity} ${category} report queued for LGU triage. Verification status is ${isVerified ? 'verified' : 'pending'}, with responder coordination recommended based on available resource needs.`;
+
+  if (!ai) {
+    return fallbackAssessment;
+  }
+
+  try {
+    const geminiResponse = await ai.models.generateContent({
+      model: 'gemini-2.5-flash',
+      contents: `Analyze this emergency data for our triage lifecycle.
+      Category: ${category}, Severity: ${severity}, Trust Matrix Status: ${isVerified ? 'Verified' : 'Pending'}.
+      Provide a brief 2-sentence structural hazard coordination assessment.`,
+    });
+
+    return geminiResponse.text || fallbackAssessment;
+  } catch (error) {
+    console.warn('[Incident Assessment]: Gemini assessment unavailable. Using fallback assessment.', error);
+    return fallbackAssessment;
+  }
+};
 
 incidentRouter.get('/', async (c) => {
   try {
@@ -24,9 +54,14 @@ incidentRouter.patch('/:id/status', async (c) => {
   try {
     const id = c.req.param('id');
     const body = await c.req.json();
+    const status = String(body.status ?? '').toLowerCase();
+
+    if (!supportedStatuses.has(status)) {
+      return c.json({ success: false, error: 'Unsupported incident status.' }, 400);
+    }
     
     await db.collection('incidents').doc(id).update({ 
-      status: body.status 
+      status
     });
     
     return c.json({ success: true, message: 'Status updated successfully' });
@@ -38,7 +73,7 @@ incidentRouter.patch('/:id/status', async (c) => {
 incidentRouter.post('/ingest', async (c) => {
   try {
     const body = await c.req.json();
-    console.log("DEBUG: Backend received payload:", body);
+    console.log('[Incident Ingest]: Payload received.');
     const { category, latitude, longitude, severity, resourcesNeeded, dataset } = body;
     const preset = getDatasetPreset(dataset);
 
@@ -49,13 +84,7 @@ incidentRouter.post('/ingest', async (c) => {
     );
 
     const finalTrustScore = isVerified ? 1.0 : 0.4;
-
-    const geminiResponse = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
-      contents: `Analyze this emergency data for our triage lifecycle. 
-      Category: ${category}, Severity: ${severity}, Trust Matrix Status: ${isVerified ? 'Verified' : 'Pending'}.
-      Provide a brief 2-sentence structural hazard coordination assessment.`,
-    });
+    const assessment = await generateAssessment(category, severity, isVerified);
 
     const formattedId = `${category.substring(0, 2).toUpperCase()}-${new Date().toISOString().slice(0, 10).replace(/-/g, '')}-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
 
@@ -66,14 +95,18 @@ incidentRouter.post('/ingest', async (c) => {
       longitude: parseFloat(longitude),
       severity: severity.toLowerCase(),
       resourcesNeeded: resourcesNeeded || [],
+      simulationContext: {
+        dataset: dataset || 'Earthquake Simulation',
+        preset
+      },
       status: isVerified ? 'verified' : 'pending',
       trustScore: finalTrustScore,
-      assessment: geminiResponse.text || "No assessment generated.",
+      assessment,
       createdAt: new Date().toISOString()
     };
 
     await db.collection('incidents').doc(formattedId).set(newIncident);
-    console.log("Successfully wrote to Firebase with ID:", formattedId);
+    console.log('[Incident Ingest]: Incident saved with ID:', formattedId);
 
     return c.json({
       success: true,
@@ -81,11 +114,11 @@ incidentRouter.post('/ingest', async (c) => {
       incidentId: formattedId,
       incidentState: newIncident.status,
       trustScore: finalTrustScore,
-      assessment: geminiResponse.text
+      assessment
     }, 201);
 
   } catch (error) {
-    console.error("DEBUG: Backend caught error:", error);
+    console.error('[Incident Ingest]: Request failed.', error);
     return c.json({ success: false, error: (error as Error).message }, 500);
   }
 });
