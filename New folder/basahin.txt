@@ -1,3 +1,0 @@
-.env -> /backend/
-.gitignore -> root
-.env.local -> /web/
