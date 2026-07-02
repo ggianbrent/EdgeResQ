@@ -11,7 +11,7 @@ It combines two prototype surfaces:
 
 The goal is to keep shared schemas, backend logic, and documentation in one place so both prototypes can evolve together.
 
-> Developed by **Team Bola** for **SparkFest 2026**.
+> Developed by **Team Shareen Bola** for **SparkFest 2026**.
 
 ## Project Brief
 
