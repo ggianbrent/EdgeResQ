@@ -7,7 +7,12 @@ import { startIncidentListener } from './services/listener.ts';
 import { loadCsvDatasets } from './utils/disasterDataset.ts';
 
 const app = new Hono();
-app.use('*', cors());
+app.use('/*', cors({
+  origin: 'http://localhost:3000',
+  allowMethods: ['GET', 'POST', 'PATCH', 'OPTIONS'],
+  allowHeaders: ['Content-Type', 'Authorization'],
+  credentials: true,
+}));
 
 // Boot up background services and load datasets into memory FIRST
 loadCsvDatasets();
@@ -18,4 +23,7 @@ app.route('/api/incidents', incidentRouter);
 app.route('/api/sms', smsRouter);
 app.route('/api/simulation', simulationRouter);
 
-export default app;
+export default {
+  port: 8080,
+  fetch: app.fetch,
+};

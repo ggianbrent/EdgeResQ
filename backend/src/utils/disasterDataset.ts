@@ -17,7 +17,7 @@ export interface SimulationPreset {
   name: string;
   description: string;
   historicalYear: number;
-  networkCondition: 'normal' | 'low_signal' | 'total_blackout';
+  networkCondition: 'normal' | 'low_signal' | 'total_blackout' | 'Online' | 'Mesh fallback' | 'Offline queue';
   cellularDropRate: number;
   targetCoordinates: { latitude: number; longitude: number };
 }
@@ -124,3 +124,25 @@ export function loadCsvDatasets() {
     console.error('[Dataset Engine Error]: Multi-file loading sequence failed.', error);
   }
 }
+
+export const getDatasetPreset = (datasetName: string) => {
+  const presets: Record<string, any> = {
+    "Yolanda (TY2013)": {
+      intensity: "Category 5",
+      windSpeed: "315 km/h",
+      networkCondition: "Offline queue",
+      trustMultiplier: 1.2
+    },
+    "Landslide Simulation": {
+      intensity: "High",
+      networkCondition: "Mesh fallback",
+      trustMultiplier: 0.9
+    },
+    "Earthquake Simulation": {
+      intensity: "Mag 7.2",
+      networkCondition: "Online",
+      trustMultiplier: 1.0
+    }
+  };
+  return presets[datasetName] || presets["Earthquake Simulation"];
+};

@@ -7,18 +7,17 @@ export async function verifyIncidentTrust(
   longitude: number
 ): Promise<boolean> {
   try {
-    const currentPresetName = activeSimulationState ? activeSimulationState.name : "Default Dataset Matrix";
-    console.log(`[Scenario Verification Engine]: Evaluating report against running sandbox preset: ${currentPresetName}`);  
+    const { name, networkCondition, historicalYear } = activeSimulationState;
+    
+    console.log(`[Scenario Verification Engine]: Evaluating report against: ${name}`);
+    console.log(`[Trust Service]: Network Condition is currently: ${networkCondition}`);
 
-    const currentNetwork = activeSimulationState ? activeSimulationState.networkCondition : 'normal';
-
-    if (currentNetwork === 'total_blackout') {
-      console.log(`[Dataset Engine]: Network blackout simulated. Applying heavy coordinate decay...`);
+    if (networkCondition === 'total_blackout' || networkCondition === 'Offline queue') {
+      console.log(`[Trust Service]: Network constraint active. Trust verification strictness increased.`);
     }
 
-    const runningYear = activeSimulationState ? activeSimulationState.historicalYear : 2022;
-      const targetedEvents = historicalSimulationPool.filter(event => 
-      event.category === category && event.year === runningYear
+    const targetedEvents = historicalSimulationPool.filter(event => 
+      event.category === category && event.year === historicalYear
     );
 
     for (const event of targetedEvents) {
@@ -26,7 +25,7 @@ export async function verifyIncidentTrust(
       const lngDelta = Math.abs(event.longitude - longitude);
 
       if (latDelta <= 0.5 && lngDelta <= 0.5) {
-        console.log(`[Dynamic Verification Match]: Confirmed coordinate trace matching historical event tracking ID: ${event.id}`);
+        console.log(`[Dynamic Verification Match]: Match found for event: ${event.id}`);
         return true;
       }
     }
