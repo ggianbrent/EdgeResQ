@@ -255,14 +255,24 @@ export default function PhoneToConsoleFlow() {
   }
 
   function updateJudge<K extends keyof JudgeControls>(key: K, val: JudgeControls[K]) {
-  setJudge((prev) => ({ ...prev, [key]: val }));
+    const updates: Partial<JudgeControls> = { [key]: val as any };
 
-  fetch(`${BACKEND_URL}/api/simulation/update`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ [key]: val }) 
-  }).catch(console.error);
-}
+    if (key === "dataset") {
+      if (val === "Yolanda (TY2013)") {
+        updates.connectivity = "Offline queue";
+      } else if (val === "Landslide Simulation" || val === "EQ Simulation") {
+        updates.connectivity = "Online";
+      }
+    }
+
+    setJudge((prev) => ({ ...prev, ...updates } as JudgeControls));
+
+    fetch(`${BACKEND_URL}/api/simulation/update`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(updates) 
+    }).catch(console.error);
+  }
 
   async function sendReport() {
     setPhase("processing");
