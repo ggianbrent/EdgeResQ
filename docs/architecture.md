@@ -2,7 +2,7 @@
 
 ## EdgeResQ
 
-EdgeResQ is a software-first disaster response platform for Philippine LGUs. It is structured as a monorepo so the mobile client, web dashboard, backend services, and shared assets can evolve together.
+EdgeResQ is a software-first disaster response platform for Philippine LGUs. It is structured as a monorepo so the web dashboard, citizen-intake simulator, backend services, and shared assets can evolve together.
 
 ## System goals
 
@@ -10,37 +10,29 @@ EdgeResQ is a software-first disaster response platform for Philippine LGUs. It 
 - Support LGU triage and verification workflows
 - Keep the architecture zero-hardware and software-defined
 - Work well in both online and degraded connectivity conditions
-- Maintain consistent data contracts across mobile, backend, and web surfaces
+- Maintain consistent data contracts across the simulator, backend, and dashboard
 
 ## System surfaces
 
-### 1. Mobile client
-The mobile app is the citizen-facing intake surface. It is responsible for:
+### 1. Web app (`web/`)
+The web app hosts two experiences in one surface:
 
-- 3-step emergency reporting
-- offline queueing
-- local capture of report payloads
-- sensor-assisted event detection
-- fallback messaging when network access is limited
+- **Citizen intake simulator** — a judge-facing, phone-shaped mockup of the citizen reporting flow (calamity type, location, resources needed), with adjustable demo conditions (GPS precision, network status, battery, sensor availability, photo availability, time of day, and dataset selection such as flood/typhoon/landslide simulation)
+- **LGU triage dashboard** — incident mapping, verification state, and operational review for responders
 
 ### 2. Backend services
 The backend is responsible for:
 
-- ingesting incident payloads
+- ingesting incident payloads from **two input paths**:
+  - **Online path** — fully structured JSON objects sent directly from the web client
+  - **SMS fallback path** — a pipe-delimited string parsed by a dedicated tokenizer (`backend/src/utils/tokenizer.ts`) into the same internal incident shape used by the online path
 - validating and normalizing reports
-- handling verification logic
+- handling verification logic (trust scoring against active disaster data)
+- generating a short Gemini-based insight summary for each incident
 - publishing updates to the dashboard
 - coordinating shared schemas and downstream consumers
 
-### 3. Web dashboard
-The web dashboard is the LGU-facing operations surface. It is responsible for:
-
-- incident mapping and triage
-- verification states such as pending and verified
-- operational review and incident tracking
-- display of structured incident metadata
-
-### 4. Shared packages
+### 3. Shared packages
 Shared packages contain reusable code and contracts such as:
 
 - data schemas
@@ -52,23 +44,27 @@ Shared packages contain reusable code and contracts such as:
 
 ```text
 EdgeResQ/
-├── apps/
-│   ├── mobile/
-│   └── web/
 ├── backend/
-├── packages/
 ├── docs/
 ├── infra/
-└── .github/
+├── packages/
+├── web/
+├── .gitignore
+├── bun.lock
+├── CONTRIBUTING.md
+├── package.json
+└── README.md
 ```
 
 ## Data flow
 
-1. A citizen submits an emergency report from the mobile app.
-2. The backend receives and validates the report.
-3. The incident is synchronized to the dashboard.
-4. LGU staff review the incident and mark it for action.
-5. Shared contracts keep the payload shape consistent across all surfaces.
+1. A citizen submits an emergency report — either as structured JSON from the web client (via the simulator or a real intake form) or as an SMS string (offline fallback).
+2. If SMS, the backend tokenizer parses the pipe-delimited string and decodes the hex payload into category, severity, and resources needed, producing the same shape as the JSON path.
+3. The backend validates the report and runs trust scoring, checking for an active disaster within 50km of the reported coordinates using a PHIVOLCS data source.
+4. Gemini generates a short 2-sentence insight for the incident.
+5. The incident is recorded in Firebase and synchronized to the dashboard.
+6. LGU staff review the incident on the dashboard and mark it for action.
+7. Shared contracts keep the payload shape consistent across all surfaces.
 
 ## Design principles
 
