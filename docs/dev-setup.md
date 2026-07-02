@@ -6,8 +6,7 @@ This document describes the software and local configuration needed to develop E
 
 EdgeResQ is a TypeScript monorepo with these main areas:
 
-- `apps/mobile/` — citizen intake and offline reporting prototype
-- `apps/web/` — LGU triage dashboard
+- `web/` — LGU triage dashboard and citizen-intake simulator (with judge controls for demoing GPS, network, battery, sensor, and dataset conditions)
 - `backend/` — ingestion, verification, and event processing
 - `packages/` — shared schemas, types, and utilities
 - `docs/` — architecture, demo, and implementation notes
