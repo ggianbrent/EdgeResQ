@@ -11,6 +11,12 @@ It combines two prototype surfaces:
 
 The goal is to keep shared schemas, backend logic, and documentation in one place so both prototypes can evolve together.
 
+> Developed by **Team Bola** for **SparkFest 2026**.
+
+## Project Brief
+
+EdgeResQ fuses multiple layers of data — phone accelerometer and IoT sensor input, authoritative government and satellite feeds (e.g. PHIVOLCS, NASA FIRMS, Meta Data for Good), AI-structured multilingual incident reports (Tagalog/Bisaya via Gemini), and an SMS fallback for off-grid areas — into a single live triage cockpit for LGUs. Each incoming report is scored with an Algorithmic Trust Score (Ts) that automatically flips markers from "Pending" to "Verified" on a real-time map, helping responders prioritize where to act first during a disaster.
+
 ## Core concept
 
 EdgeResQ is organized around a software-first disaster response flow:
@@ -19,6 +25,21 @@ EdgeResQ is organized around a software-first disaster response flow:
 2. **Validation and verification** through backend services
 3. **Incident triage** in the web dashboard
 4. **Documentation and coordination** across the full repository
+
+## Team
+
+**Team Name:** Bola
+
+**Members:**
+- Arnaez, Anjelo Benedict
+- Balocating, Aaliyah Marie
+- Bomediano, John David
+- Maligaya, Gian Brent
+
+## Google Technologies Used
+
+- **Gemini API** — structures multilingual (Tagalog/Bisaya) incident reports and powers AI-assisted triage
+- **Firebase** — real-time data sync and backend infrastructure
 
 ## Repository structure
 
